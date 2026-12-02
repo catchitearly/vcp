@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T03:00:16.560485",
-  "replay_start": "2026-11-24",
-  "replay_end": "2026-12-01",
+  "generated_at": "2026-12-02T11:10:57.696241",
+  "replay_start": "2026-11-25",
+  "replay_end": "2026-12-02",
   "require_yearly_high_volume": false,
   "universe_size": 1032,
-  "hits_count": 175,
+  "hits_count": 184,
   "results": [
     {
       "symbol": "JAICORPLTD",
@@ -12,13 +12,13 @@
       "expansion_pct_gain": 10.68,
       "expansion_close": 95.34,
       "expansion_volume": 97902013,
-      "volume_ema50_at_expansion": 4211642,
+      "volume_ema50_at_expansion": 4211665,
       "volume_multiple": 23.25,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-19",
       "peak_high": 101.95,
       "max_drawdown_from_peak_close_pct": 15.49,
-      "current_close": NaN,
+      "current_close": 86.79,
       "as_of_date": "2026-11-30",
       "inside_bar_dates": [
         "2026-10-27",
@@ -28,8 +28,32 @@
       "latest_inside_bar_date": "2026-11-25",
       "name": "Jai Corp Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-11-30"
+    },
+    {
+      "symbol": "DCXINDIA",
+      "expansion_date": "2026-11-12",
+      "expansion_pct_gain": 10.81,
+      "expansion_close": 161.99,
+      "expansion_volume": 60006441,
+      "volume_ema50_at_expansion": 2727517,
+      "volume_multiple": 22.0,
+      "yearly_high_volume_checked": false,
+      "peak_date": "2026-11-12",
+      "peak_high": 168.5,
+      "max_drawdown_from_peak_close_pct": 16.82,
+      "current_close": 145.33,
+      "as_of_date": "2026-12-01",
+      "inside_bar_dates": [
+        "2026-11-30",
+        "2026-12-01"
+      ],
+      "latest_inside_bar_date": "2026-12-01",
+      "name": "DCX Systems Ltd",
+      "category": "smallcap",
+      "first_seen_asof": "2026-11-30",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "PLATIND",
@@ -37,14 +61,14 @@
       "expansion_pct_gain": 11.62,
       "expansion_close": 228.06,
       "expansion_volume": 9734011,
-      "volume_ema50_at_expansion": 450870,
+      "volume_ema50_at_expansion": 450871,
       "volume_multiple": 21.59,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-22",
       "peak_high": 246.49,
-      "max_drawdown_from_peak_close_pct": 15.81,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "max_drawdown_from_peak_close_pct": 17.44,
+      "current_close": 203.51,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-06",
         "2026-11-13",
@@ -53,8 +77,31 @@
       "latest_inside_bar_date": "2026-11-26",
       "name": "Platinum Industries Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
+    },
+    {
+      "symbol": "BLKASHYAP",
+      "expansion_date": "2026-11-19",
+      "expansion_pct_gain": 12.14,
+      "expansion_close": 58.82,
+      "expansion_volume": 99748106,
+      "volume_ema50_at_expansion": 4745358,
+      "volume_multiple": 21.02,
+      "yearly_high_volume_checked": false,
+      "peak_date": "2026-11-19",
+      "peak_high": 60.35,
+      "max_drawdown_from_peak_close_pct": 11.95,
+      "current_close": 54.47,
+      "as_of_date": "2026-12-01",
+      "inside_bar_dates": [
+        "2026-12-01"
+      ],
+      "latest_inside_bar_date": "2026-12-01",
+      "name": "B. L. Kashyap And Sons Limited",
+      "category": "smallcap",
+      "first_seen_asof": "2026-12-01",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "PDSL",
@@ -62,7 +109,7 @@
       "expansion_pct_gain": 11.85,
       "expansion_close": 399.93,
       "expansion_volume": 13834923,
-      "volume_ema50_at_expansion": 670536,
+      "volume_ema50_at_expansion": 670537,
       "volume_multiple": 20.63,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-12",
@@ -76,7 +123,7 @@
       "latest_inside_bar_date": "2026-11-20",
       "name": "PDS Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
+      "first_seen_asof": "2026-11-25",
       "last_seen_asof": "2026-11-29"
     },
     {
@@ -85,14 +132,14 @@
       "expansion_pct_gain": 12.04,
       "expansion_close": 329.8,
       "expansion_volume": 28533954,
-      "volume_ema50_at_expansion": 1412517,
+      "volume_ema50_at_expansion": 1412516,
       "volume_multiple": 20.2,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-22",
       "peak_high": 358.8,
       "max_drawdown_from_peak_close_pct": 16.32,
-      "current_close": 314.65,
-      "as_of_date": "2026-11-30",
+      "current_close": 315.05,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-13",
         "2026-11-23"
@@ -100,8 +147,31 @@
       "latest_inside_bar_date": "2026-11-23",
       "name": "The India Cements Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
+    },
+    {
+      "symbol": "UGROCAP",
+      "expansion_date": "2026-11-20",
+      "expansion_pct_gain": 9.6,
+      "expansion_close": 80.72,
+      "expansion_volume": 84307107,
+      "volume_ema50_at_expansion": 4186982,
+      "volume_multiple": 20.14,
+      "yearly_high_volume_checked": false,
+      "peak_date": "2026-11-23",
+      "peak_high": 84.87,
+      "max_drawdown_from_peak_close_pct": 9.53,
+      "current_close": 78.41,
+      "as_of_date": "2026-12-01",
+      "inside_bar_dates": [
+        "2026-12-01"
+      ],
+      "latest_inside_bar_date": "2026-12-01",
+      "name": "Ugro Capital Ltd",
+      "category": "smallcap",
+      "first_seen_asof": "2026-12-01",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "TRIDENT",
@@ -109,23 +179,24 @@
       "expansion_pct_gain": 7.11,
       "expansion_close": 23.79,
       "expansion_volume": 274007383,
-      "volume_ema50_at_expansion": 14225518,
+      "volume_ema50_at_expansion": 14225523,
       "volume_multiple": 19.26,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-03",
       "peak_high": 25.19,
       "max_drawdown_from_peak_close_pct": 9.65,
-      "current_close": 23.71,
-      "as_of_date": "2026-11-30",
+      "current_close": 24.05,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-13",
-        "2026-11-20"
+        "2026-11-20",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-20",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Trident Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "NDRAUTO",
@@ -139,8 +210,8 @@
       "peak_date": "2026-11-18",
       "peak_high": 809.85,
       "max_drawdown_from_peak_close_pct": 9.76,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 742.4,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-26"
       ],
@@ -148,7 +219,7 @@
       "name": "NDR Auto Components Ltd",
       "category": "smallcap",
       "first_seen_asof": "2026-11-26",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "EUROPRATIK",
@@ -156,14 +227,14 @@
       "expansion_pct_gain": 13.8,
       "expansion_close": 183.37,
       "expansion_volume": 15067182,
-      "volume_ema50_at_expansion": 814415,
+      "volume_ema50_at_expansion": 814416,
       "volume_multiple": 18.5,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-19",
       "peak_high": 202.5,
       "max_drawdown_from_peak_close_pct": 17.5,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 190.31,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-10-28",
         "2026-11-09",
@@ -172,8 +243,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "Euro Pratik Sales Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "SALZERELEC",
@@ -181,22 +252,22 @@
       "expansion_pct_gain": 15.95,
       "expansion_close": 552.35,
       "expansion_volume": 2875497,
-      "volume_ema50_at_expansion": 156325,
+      "volume_ema50_at_expansion": 156327,
       "volume_multiple": 18.39,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-13",
       "peak_high": 574.7,
-      "max_drawdown_from_peak_close_pct": 8.38,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "max_drawdown_from_peak_close_pct": 10.35,
+      "current_close": 515.2,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-20"
       ],
       "latest_inside_bar_date": "2026-11-20",
       "name": "Salzer Electronics Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "TARC",
@@ -204,22 +275,22 @@
       "expansion_pct_gain": 10.82,
       "expansion_close": 125.18,
       "expansion_volume": 33545126,
-      "volume_ema50_at_expansion": 1859144,
+      "volume_ema50_at_expansion": 1859148,
       "volume_multiple": 18.04,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-11",
       "peak_high": 139.4,
       "max_drawdown_from_peak_close_pct": 15.82,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 131.62,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-17"
       ],
       "latest_inside_bar_date": "2026-11-17",
       "name": "Tarc Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "TALBROAUTO",
@@ -233,16 +304,16 @@
       "peak_date": "2026-11-11",
       "peak_high": 456.66,
       "max_drawdown_from_peak_close_pct": 16.97,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 418.05,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-19"
       ],
       "latest_inside_bar_date": "2026-11-19",
       "name": "Talbros Automotive Components Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "SUBROS",
@@ -250,14 +321,14 @@
       "expansion_pct_gain": 13.1,
       "expansion_close": 693.25,
       "expansion_volume": 5971955,
-      "volume_ema50_at_expansion": 336539,
+      "volume_ema50_at_expansion": 336538,
       "volume_multiple": 17.75,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-18",
       "peak_high": 715.0,
       "max_drawdown_from_peak_close_pct": 10.8,
-      "current_close": 657.5,
-      "as_of_date": "2026-11-30",
+      "current_close": 656.45,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-27"
       ],
@@ -265,7 +336,7 @@
       "name": "Subros Limited",
       "category": "smallcap",
       "first_seen_asof": "2026-11-27",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "IXIGO",
@@ -273,14 +344,14 @@
       "expansion_pct_gain": 8.74,
       "expansion_close": 157.08,
       "expansion_volume": 82217500,
-      "volume_ema50_at_expansion": 4652005,
+      "volume_ema50_at_expansion": 4652004,
       "volume_multiple": 17.67,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-19",
       "peak_high": 165.99,
       "max_drawdown_from_peak_close_pct": 16.2,
-      "current_close": 166.43,
-      "as_of_date": "2026-11-30",
+      "current_close": 164.99,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-10-27",
         "2026-11-11",
@@ -290,8 +361,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "Le Travenues Technology Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "GLOBUSSPR",
@@ -304,9 +375,9 @@
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-19",
       "peak_high": 826.9,
-      "max_drawdown_from_peak_close_pct": 10.56,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "max_drawdown_from_peak_close_pct": 10.68,
+      "current_close": 764.6,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-27"
       ],
@@ -314,7 +385,7 @@
       "name": "Globus Spirits Limited",
       "category": "smallcap",
       "first_seen_asof": "2026-11-27",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "HARIOMPIPE",
@@ -322,14 +393,14 @@
       "expansion_pct_gain": 11.36,
       "expansion_close": 376.5,
       "expansion_volume": 6009022,
-      "volume_ema50_at_expansion": 344675,
+      "volume_ema50_at_expansion": 344677,
       "volume_multiple": 17.43,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-05",
       "peak_high": 396.0,
       "max_drawdown_from_peak_close_pct": 19.63,
-      "current_close": 323.55,
-      "as_of_date": "2026-11-30",
+      "current_close": 329.3,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-13",
         "2026-11-26",
@@ -338,8 +409,8 @@
       "latest_inside_bar_date": "2026-11-30",
       "name": "Hariom Pipe Industries Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "DHANBANK",
@@ -347,7 +418,7 @@
       "expansion_pct_gain": 14.81,
       "expansion_close": 40.24,
       "expansion_volume": 109145887,
-      "volume_ema50_at_expansion": 6330638,
+      "volume_ema50_at_expansion": 6330640,
       "volume_multiple": 17.24,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-17",
@@ -362,7 +433,30 @@
       "name": "Dhanlaxmi Bank Limited",
       "category": "smallcap",
       "first_seen_asof": "2026-11-30",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-11-30"
+    },
+    {
+      "symbol": "GREENLAM",
+      "expansion_date": "2026-11-18",
+      "expansion_pct_gain": 10.61,
+      "expansion_close": 228.03,
+      "expansion_volume": 3719716,
+      "volume_ema50_at_expansion": 215859,
+      "volume_multiple": 17.23,
+      "yearly_high_volume_checked": false,
+      "peak_date": "2026-11-19",
+      "peak_high": 240.0,
+      "max_drawdown_from_peak_close_pct": 10.3,
+      "current_close": 221.93,
+      "as_of_date": "2026-12-01",
+      "inside_bar_dates": [
+        "2026-11-26"
+      ],
+      "latest_inside_bar_date": "2026-11-26",
+      "name": "Greenlam Industries Limited",
+      "category": "smallcap",
+      "first_seen_asof": "2026-12-01",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "IKIO",
@@ -376,16 +470,17 @@
       "peak_date": "2026-11-06",
       "peak_high": 208.68,
       "max_drawdown_from_peak_close_pct": 10.94,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 190.87,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-26",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "IKIO Lighting Ltd",
       "category": "smallcap",
       "first_seen_asof": "2026-11-26",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "VGUARD",
@@ -393,14 +488,14 @@
       "expansion_pct_gain": 7.9,
       "expansion_close": 284.85,
       "expansion_volume": 27366811,
-      "volume_ema50_at_expansion": 1613776,
+      "volume_ema50_at_expansion": 1613777,
       "volume_multiple": 16.96,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-29",
       "peak_high": 294.0,
       "max_drawdown_from_peak_close_pct": 4.93,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 305.95,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-11",
         "2026-11-27"
@@ -408,8 +503,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "V-guard Industries Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "IRMENERGY",
@@ -423,16 +518,16 @@
       "peak_date": "2026-11-09",
       "peak_high": 284.4,
       "max_drawdown_from_peak_close_pct": 13.52,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 246.95,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-17"
       ],
       "latest_inside_bar_date": "2026-11-17",
       "name": "IRM Energy Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "YATRA",
@@ -440,14 +535,14 @@
       "expansion_pct_gain": 19.99,
       "expansion_close": 93.75,
       "expansion_volume": 57928288,
-      "volume_ema50_at_expansion": 3556279,
+      "volume_ema50_at_expansion": 3556280,
       "volume_multiple": 16.29,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-17",
       "peak_high": 103.0,
-      "max_drawdown_from_peak_close_pct": 16.43,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "max_drawdown_from_peak_close_pct": 17.77,
+      "current_close": 87.44,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-26",
         "2026-11-27"
@@ -456,7 +551,7 @@
       "name": "Yatra Online Ltd",
       "category": "smallcap",
       "first_seen_asof": "2026-11-26",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "KITEX",
@@ -464,7 +559,7 @@
       "expansion_pct_gain": 15.08,
       "expansion_close": 133.23,
       "expansion_volume": 19652842,
-      "volume_ema50_at_expansion": 1207038,
+      "volume_ema50_at_expansion": 1207046,
       "volume_multiple": 16.28,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-05",
@@ -480,7 +575,7 @@
       "latest_inside_bar_date": "2026-11-20",
       "name": "Kitex Garments Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
+      "first_seen_asof": "2026-11-25",
       "last_seen_asof": "2026-11-29"
     },
     {
@@ -489,14 +584,14 @@
       "expansion_pct_gain": 19.95,
       "expansion_close": 629.4,
       "expansion_volume": 4988695,
-      "volume_ema50_at_expansion": 307275,
+      "volume_ema50_at_expansion": 307276,
       "volume_multiple": 16.24,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-13",
       "peak_high": 695.0,
       "max_drawdown_from_peak_close_pct": 13.37,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 665.45,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-26"
       ],
@@ -504,7 +599,7 @@
       "name": "Mm Forgings Limited",
       "category": "smallcap",
       "first_seen_asof": "2026-11-26",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "ROTO",
@@ -512,22 +607,23 @@
       "expansion_pct_gain": 14.46,
       "expansion_close": 76.96,
       "expansion_volume": 23188695,
-      "volume_ema50_at_expansion": 1432090,
+      "volume_ema50_at_expansion": 1431869,
       "volume_multiple": 16.19,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-12",
       "peak_high": 79.9,
       "max_drawdown_from_peak_close_pct": 14.88,
-      "current_close": 68.01,
-      "as_of_date": "2026-11-30",
+      "current_close": 68.9,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
-        "2026-11-19"
+        "2026-11-19",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-19",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Roto Pumps Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "SAREGAMA",
@@ -535,23 +631,24 @@
       "expansion_pct_gain": 13.27,
       "expansion_close": 636.8,
       "expansion_volume": 21255680,
-      "volume_ema50_at_expansion": 1346044,
+      "volume_ema50_at_expansion": 1346045,
       "volume_multiple": 15.79,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-05",
       "peak_high": 671.0,
       "max_drawdown_from_peak_close_pct": 9.93,
-      "current_close": 604.4,
-      "as_of_date": "2026-11-30",
+      "current_close": 609.05,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-13",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-27",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Saregama India Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "SYNGENE",
@@ -559,14 +656,14 @@
       "expansion_pct_gain": 12.19,
       "expansion_close": 410.85,
       "expansion_volume": 32965479,
-      "volume_ema50_at_expansion": 2115549,
+      "volume_ema50_at_expansion": 2115548,
       "volume_multiple": 15.58,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-03",
       "peak_high": 419.0,
       "max_drawdown_from_peak_close_pct": 2.96,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 455.2,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-25"
       ],
@@ -574,7 +671,7 @@
       "name": "Syngene International Limited",
       "category": "smallcap",
       "first_seen_asof": "2026-11-25",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "IVALUE",
@@ -582,22 +679,23 @@
       "expansion_pct_gain": 13.65,
       "expansion_close": 221.04,
       "expansion_volume": 7114894,
-      "volume_ema50_at_expansion": 469863,
+      "volume_ema50_at_expansion": 469857,
       "volume_multiple": 15.14,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-06",
       "peak_high": 233.38,
       "max_drawdown_from_peak_close_pct": 13.6,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 229.8,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-27",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Ivalue Infosolutions Ltd",
       "category": "smallcap",
       "first_seen_asof": "2026-11-27",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "VASCONEQ",
@@ -605,25 +703,26 @@
       "expansion_pct_gain": 11.17,
       "expansion_close": 33.53,
       "expansion_volume": 20015023,
-      "volume_ema50_at_expansion": 1358759,
+      "volume_ema50_at_expansion": 1358737,
       "volume_multiple": 14.73,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-16",
       "peak_high": 34.26,
       "max_drawdown_from_peak_close_pct": 15.06,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 30.79,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-10-26",
         "2026-11-11",
         "2026-11-12",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-26",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Vascon Engineers Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "PPLPHARMA",
@@ -631,14 +730,14 @@
       "expansion_pct_gain": 17.15,
       "expansion_close": 232.8,
       "expansion_volume": 118072228,
-      "volume_ema50_at_expansion": 8089753,
+      "volume_ema50_at_expansion": 8089762,
       "volume_multiple": 14.6,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-02",
       "peak_high": 243.2,
       "max_drawdown_from_peak_close_pct": 5.02,
-      "current_close": 239.93,
-      "as_of_date": "2026-11-30",
+      "current_close": 249.42,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-11",
         "2026-11-17",
@@ -647,8 +746,8 @@
       "latest_inside_bar_date": "2026-11-23",
       "name": "Piramal Pharma Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "ORIENTELEC",
@@ -656,7 +755,7 @@
       "expansion_pct_gain": 13.39,
       "expansion_close": 197.14,
       "expansion_volume": 10829446,
-      "volume_ema50_at_expansion": 742804,
+      "volume_ema50_at_expansion": 742818,
       "volume_multiple": 14.58,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-16",
@@ -671,8 +770,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "Orient Electric Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-11-30"
     },
     {
       "symbol": "ONESOURCE",
@@ -686,8 +785,8 @@
       "peak_date": "2026-10-28",
       "peak_high": 1642.9,
       "max_drawdown_from_peak_close_pct": 7.02,
-      "current_close": 1527.6,
-      "as_of_date": "2026-11-30",
+      "current_close": 1554.7,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-12",
         "2026-11-25"
@@ -695,8 +794,8 @@
       "latest_inside_bar_date": "2026-11-25",
       "name": "OneSource Specialty Pharma Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "BELRISE",
@@ -704,22 +803,22 @@
       "expansion_pct_gain": 9.24,
       "expansion_close": 235.09,
       "expansion_volume": 90248639,
-      "volume_ema50_at_expansion": 6392598,
+      "volume_ema50_at_expansion": 6392613,
       "volume_multiple": 14.12,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-16",
       "peak_high": 241.95,
       "max_drawdown_from_peak_close_pct": 3.09,
-      "current_close": 246.08,
-      "as_of_date": "2026-11-30",
+      "current_close": 245.15,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-23"
       ],
       "latest_inside_bar_date": "2026-11-23",
       "name": "Belrise Industries Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "SPMLINFRA",
@@ -727,14 +826,14 @@
       "expansion_pct_gain": 14.45,
       "expansion_close": 157.54,
       "expansion_volume": 6125074,
-      "volume_ema50_at_expansion": 437185,
+      "volume_ema50_at_expansion": 437187,
       "volume_multiple": 14.01,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-09",
       "peak_high": 165.44,
-      "max_drawdown_from_peak_close_pct": 17.54,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "max_drawdown_from_peak_close_pct": 18.84,
+      "current_close": 134.27,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-23",
         "2026-11-26"
@@ -742,8 +841,31 @@
       "latest_inside_bar_date": "2026-11-26",
       "name": "Spml Infra Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
+    },
+    {
+      "symbol": "KPIGREEN",
+      "expansion_date": "2026-11-09",
+      "expansion_pct_gain": 12.57,
+      "expansion_close": 331.4,
+      "expansion_volume": 40350489,
+      "volume_ema50_at_expansion": 2929304,
+      "volume_multiple": 13.77,
+      "yearly_high_volume_checked": false,
+      "peak_date": "2026-11-09",
+      "peak_high": 364.4,
+      "max_drawdown_from_peak_close_pct": 18.24,
+      "current_close": 312.55,
+      "as_of_date": "2026-12-01",
+      "inside_bar_dates": [
+        "2026-12-01"
+      ],
+      "latest_inside_bar_date": "2026-12-01",
+      "name": "KPI Green Energy Ltd",
+      "category": "smallcap",
+      "first_seen_asof": "2026-12-01",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "SPARC",
@@ -751,24 +873,25 @@
       "expansion_pct_gain": 8.93,
       "expansion_close": 210.8,
       "expansion_volume": 30874820,
-      "volume_ema50_at_expansion": 2253951,
+      "volume_ema50_at_expansion": 2253982,
       "volume_multiple": 13.7,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-09",
       "peak_high": 219.49,
       "max_drawdown_from_peak_close_pct": 17.6,
-      "current_close": 180.87,
-      "as_of_date": "2026-11-30",
+      "current_close": 185.26,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-19",
         "2026-11-20",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-26",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Sun Pharma Advanced Research Company Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "BSOFT",
@@ -776,14 +899,14 @@
       "expansion_pct_gain": 11.89,
       "expansion_close": 339.28,
       "expansion_volume": 63392961,
-      "volume_ema50_at_expansion": 4740238,
+      "volume_ema50_at_expansion": 4740249,
       "volume_multiple": 13.37,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-29",
       "peak_high": 348.69,
-      "max_drawdown_from_peak_close_pct": 14.29,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "max_drawdown_from_peak_close_pct": 14.92,
+      "current_close": 301.05,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-09",
         "2026-11-26"
@@ -791,8 +914,31 @@
       "latest_inside_bar_date": "2026-11-26",
       "name": "Birlasoft Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
+    },
+    {
+      "symbol": "INDRAMEDCO",
+      "expansion_date": "2026-11-16",
+      "expansion_pct_gain": 6.92,
+      "expansion_close": 353.0,
+      "expansion_volume": 5179403,
+      "volume_ema50_at_expansion": 389739,
+      "volume_multiple": 13.29,
+      "yearly_high_volume_checked": false,
+      "peak_date": "2026-11-20",
+      "peak_high": 369.0,
+      "max_drawdown_from_peak_close_pct": 5.5,
+      "current_close": 357.85,
+      "as_of_date": "2026-12-01",
+      "inside_bar_dates": [
+        "2026-12-01"
+      ],
+      "latest_inside_bar_date": "2026-12-01",
+      "name": "Indraprastha Medical Corporation Limited",
+      "category": "smallcap",
+      "first_seen_asof": "2026-12-01",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "JISLJALEQS",
@@ -800,14 +946,14 @@
       "expansion_pct_gain": 19.87,
       "expansion_close": 28.47,
       "expansion_volume": 127834749,
-      "volume_ema50_at_expansion": 9850780,
+      "volume_ema50_at_expansion": 9850784,
       "volume_multiple": 12.98,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-05",
       "peak_high": 30.24,
       "max_drawdown_from_peak_close_pct": 17.63,
-      "current_close": 26.18,
-      "as_of_date": "2026-11-30",
+      "current_close": 25.95,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-11",
         "2026-11-27"
@@ -815,8 +961,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "Jain Irrigation Systems Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "BLUEJET",
@@ -824,22 +970,23 @@
       "expansion_pct_gain": 8.37,
       "expansion_close": 576.35,
       "expansion_volume": 10726832,
-      "volume_ema50_at_expansion": 827004,
+      "volume_ema50_at_expansion": 827005,
       "volume_multiple": 12.97,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-05",
       "peak_high": 602.95,
       "max_drawdown_from_peak_close_pct": 15.56,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 516.6,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-26",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Blue Jet Healthcare Ltd",
       "category": "smallcap",
       "first_seen_asof": "2026-11-26",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "KRBL",
@@ -847,22 +994,22 @@
       "expansion_pct_gain": 10.59,
       "expansion_close": 401.45,
       "expansion_volume": 11717862,
-      "volume_ema50_at_expansion": 909890,
+      "volume_ema50_at_expansion": 909895,
       "volume_multiple": 12.88,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-05",
       "peak_high": 419.0,
       "max_drawdown_from_peak_close_pct": 3.32,
-      "current_close": 412.6,
-      "as_of_date": "2026-11-30",
+      "current_close": 409.45,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-16"
       ],
       "latest_inside_bar_date": "2026-11-16",
       "name": "Krbl Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "GMDCLTD",
@@ -870,14 +1017,14 @@
       "expansion_pct_gain": 10.24,
       "expansion_close": 469.2,
       "expansion_volume": 26124029,
-      "volume_ema50_at_expansion": 2040710,
+      "volume_ema50_at_expansion": 2040714,
       "volume_multiple": 12.8,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-11",
       "peak_high": 507.0,
       "max_drawdown_from_peak_close_pct": 10.23,
-      "current_close": 462.65,
-      "as_of_date": "2026-11-30",
+      "current_close": 458.7,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-12",
         "2026-11-26",
@@ -886,8 +1033,8 @@
       "latest_inside_bar_date": "2026-11-30",
       "name": "Gujarat Mineral Development Corporation Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "IGIL",
@@ -895,14 +1042,14 @@
       "expansion_pct_gain": 7.91,
       "expansion_close": 381.15,
       "expansion_volume": 20608368,
-      "volume_ema50_at_expansion": 1611232,
+      "volume_ema50_at_expansion": 1611237,
       "volume_multiple": 12.79,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-27",
       "peak_high": 419.0,
       "max_drawdown_from_peak_close_pct": 6.31,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 470.95,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-04",
         "2026-11-18",
@@ -911,8 +1058,8 @@
       "latest_inside_bar_date": "2026-11-23",
       "name": "International Gemmological Institute (India) Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "GANESHCP",
@@ -920,14 +1067,14 @@
       "expansion_pct_gain": 8.48,
       "expansion_close": 168.62,
       "expansion_volume": 4615159,
-      "volume_ema50_at_expansion": 361479,
+      "volume_ema50_at_expansion": 361478,
       "volume_multiple": 12.77,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-19",
       "peak_high": 172.53,
       "max_drawdown_from_peak_close_pct": 11.36,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 172.99,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-10-28",
         "2026-11-12",
@@ -939,8 +1086,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "Ganesh Consumer Products Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "SAILIFE",
@@ -948,14 +1095,14 @@
       "expansion_pct_gain": 11.95,
       "expansion_close": 1785.1,
       "expansion_volume": 13228347,
-      "volume_ema50_at_expansion": 1041428,
+      "volume_ema50_at_expansion": 1041429,
       "volume_multiple": 12.7,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-13",
       "peak_high": 1954.8,
       "max_drawdown_from_peak_close_pct": 10.4,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 1851.2,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-19",
         "2026-11-23",
@@ -964,8 +1111,8 @@
       "latest_inside_bar_date": "2026-11-26",
       "name": "Sai Life Sciences Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "FUSION",
@@ -979,8 +1126,8 @@
       "peak_date": "2026-11-05",
       "peak_high": 165.3,
       "max_drawdown_from_peak_close_pct": 8.6,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 153.89,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-13",
         "2026-11-27"
@@ -988,8 +1135,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "Fusion Micro Finance Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "HBLENGINE",
@@ -997,25 +1144,26 @@
       "expansion_pct_gain": 17.27,
       "expansion_close": 833.15,
       "expansion_volume": 39119356,
-      "volume_ema50_at_expansion": 3103041,
+      "volume_ema50_at_expansion": 3103014,
       "volume_multiple": 12.61,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-16",
       "peak_high": 842.0,
       "max_drawdown_from_peak_close_pct": 12.32,
-      "current_close": 738.25,
-      "as_of_date": "2026-11-30",
+      "current_close": 752.8,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-12",
         "2026-11-18",
         "2026-11-25",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-26",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "HBL Engineering Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "CHEMPLASTS",
@@ -1029,8 +1177,8 @@
       "peak_date": "2026-11-09",
       "peak_high": 255.0,
       "max_drawdown_from_peak_close_pct": 7.58,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 261.05,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-19",
         "2026-11-26"
@@ -1038,8 +1186,8 @@
       "latest_inside_bar_date": "2026-11-26",
       "name": "Chemplast Sanmar Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "KIRLOSBROS",
@@ -1052,19 +1200,20 @@
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-02",
       "peak_high": 1864.0,
-      "max_drawdown_from_peak_close_pct": 16.52,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "max_drawdown_from_peak_close_pct": 16.85,
+      "current_close": 1560.4,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-18",
         "2026-11-23",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-26",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Kirloskar Brothers Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "CYIENT",
@@ -1072,14 +1221,14 @@
       "expansion_pct_gain": 7.81,
       "expansion_close": 1220.49,
       "expansion_volume": 19888724,
-      "volume_ema50_at_expansion": 1603482,
+      "volume_ema50_at_expansion": 1603481,
       "volume_multiple": 12.4,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-26",
       "peak_high": 1264.04,
       "max_drawdown_from_peak_close_pct": 14.08,
-      "current_close": 1208.8,
-      "as_of_date": "2026-11-30",
+      "current_close": 1239.7,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-02",
         "2026-11-12",
@@ -1089,34 +1238,8 @@
       "latest_inside_bar_date": "2026-11-23",
       "name": "Cyient Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
-    },
-    {
-      "symbol": "STANLEY",
-      "expansion_date": "2026-10-16",
-      "expansion_pct_gain": 11.29,
-      "expansion_close": 141.0,
-      "expansion_volume": 2581234,
-      "volume_ema50_at_expansion": 211203,
-      "volume_multiple": 12.22,
-      "yearly_high_volume_checked": false,
-      "peak_date": "2026-10-19",
-      "peak_high": 143.94,
-      "max_drawdown_from_peak_close_pct": 16.76,
-      "current_close": 119.83,
-      "as_of_date": "2026-11-23",
-      "inside_bar_dates": [
-        "2026-10-26",
-        "2026-11-02",
-        "2026-11-06",
-        "2026-11-20"
-      ],
-      "latest_inside_bar_date": "2026-11-20",
-      "name": "Stanley Lifestyles Ltd",
-      "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-11-24"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "EUREKAFORB",
@@ -1124,14 +1247,14 @@
       "expansion_pct_gain": 11.08,
       "expansion_close": 347.8,
       "expansion_volume": 4490586,
-      "volume_ema50_at_expansion": 376271,
+      "volume_ema50_at_expansion": 376272,
       "volume_multiple": 11.93,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-06",
       "peak_high": 367.9,
       "max_drawdown_from_peak_close_pct": 1.32,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 401.85,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-11",
         "2026-11-12",
@@ -1141,8 +1264,8 @@
       "latest_inside_bar_date": "2026-11-26",
       "name": "Eureka Forbes Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "EUROPRATIK",
@@ -1150,14 +1273,14 @@
       "expansion_pct_gain": 6.99,
       "expansion_close": 196.19,
       "expansion_volume": 17497280,
-      "volume_ema50_at_expansion": 1468645,
+      "volume_ema50_at_expansion": 1468646,
       "volume_multiple": 11.91,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-19",
       "peak_high": 202.5,
       "max_drawdown_from_peak_close_pct": 17.5,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 190.31,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-10-28",
         "2026-11-09",
@@ -1166,8 +1289,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "Euro Pratik Sales Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "GABRIEL",
@@ -1175,14 +1298,14 @@
       "expansion_pct_gain": 16.53,
       "expansion_close": 1641.2,
       "expansion_volume": 8058518,
-      "volume_ema50_at_expansion": 683082,
+      "volume_ema50_at_expansion": 683070,
       "volume_multiple": 11.8,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-12",
       "peak_high": 1690.0,
       "max_drawdown_from_peak_close_pct": 11.76,
-      "current_close": 1518.2,
-      "as_of_date": "2026-11-30",
+      "current_close": 1499.0,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-20",
         "2026-11-30"
@@ -1190,8 +1313,8 @@
       "latest_inside_bar_date": "2026-11-30",
       "name": "Gabriel India Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "PIXTRANS",
@@ -1219,7 +1342,7 @@
       "latest_inside_bar_date": "2026-11-26",
       "name": "Pix Transmission Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
+      "first_seen_asof": "2026-11-25",
       "last_seen_asof": "2026-11-26"
     },
     {
@@ -1228,7 +1351,7 @@
       "expansion_pct_gain": 10.19,
       "expansion_close": 180.94,
       "expansion_volume": 10781526,
-      "volume_ema50_at_expansion": 928887,
+      "volume_ema50_at_expansion": 928875,
       "volume_multiple": 11.61,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-04",
@@ -1242,7 +1365,7 @@
       "latest_inside_bar_date": "2026-11-16",
       "name": "Sandur Manganese & Iron Ores Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
+      "first_seen_asof": "2026-11-25",
       "last_seen_asof": "2026-11-29"
     },
     {
@@ -1251,22 +1374,23 @@
       "expansion_pct_gain": 7.17,
       "expansion_close": 104.28,
       "expansion_volume": 13818123,
-      "volume_ema50_at_expansion": 1197353,
+      "volume_ema50_at_expansion": 1197354,
       "volume_multiple": 11.54,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-12",
       "peak_high": 107.95,
       "max_drawdown_from_peak_close_pct": 8.59,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 103.23,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
-        "2026-11-19"
+        "2026-11-19",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-19",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Bombay Dyeing & Mfg Company Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "SATIN",
@@ -1274,47 +1398,25 @@
       "expansion_pct_gain": 10.12,
       "expansion_close": 251.18,
       "expansion_volume": 8178814,
-      "volume_ema50_at_expansion": 715734,
+      "volume_ema50_at_expansion": 715735,
       "volume_multiple": 11.43,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-04",
       "peak_high": 260.0,
-      "max_drawdown_from_peak_close_pct": 3.01,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "max_drawdown_from_peak_close_pct": 7.96,
+      "current_close": 239.3,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-06",
         "2026-11-17",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-25",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Satin Creditcare Network Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
-    },
-    {
-      "symbol": "JWL",
-      "expansion_date": "2026-10-29",
-      "expansion_pct_gain": 6.66,
-      "expansion_close": 193.11,
-      "expansion_volume": 30872284,
-      "volume_ema50_at_expansion": 2717881,
-      "volume_multiple": 11.36,
-      "yearly_high_volume_checked": false,
-      "peak_date": "2026-11-03",
-      "peak_high": 198.81,
-      "max_drawdown_from_peak_close_pct": 6.75,
-      "current_close": 185.39,
-      "as_of_date": "2026-11-23",
-      "inside_bar_dates": [
-        "2026-11-12"
-      ],
-      "latest_inside_bar_date": "2026-11-12",
-      "name": "Jupiter Wagons Ltd",
-      "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-11-24"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "MTNL",
@@ -1322,14 +1424,14 @@
       "expansion_pct_gain": 11.13,
       "expansion_close": 26.86,
       "expansion_volume": 83200354,
-      "volume_ema50_at_expansion": 7338690,
+      "volume_ema50_at_expansion": 7338689,
       "volume_multiple": 11.34,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-06",
       "peak_high": 28.49,
       "max_drawdown_from_peak_close_pct": 18.22,
-      "current_close": 23.85,
-      "as_of_date": "2026-11-30",
+      "current_close": 25.46,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-19",
         "2026-11-27"
@@ -1337,32 +1439,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "Mahanagar Telephone Nigam Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
-    },
-    {
-      "symbol": "KALAMANDIR",
-      "expansion_date": "2026-11-06",
-      "expansion_pct_gain": 9.79,
-      "expansion_close": 89.05,
-      "expansion_volume": 17524980,
-      "volume_ema50_at_expansion": 1545607,
-      "volume_multiple": 11.34,
-      "yearly_high_volume_checked": false,
-      "peak_date": "2026-11-09",
-      "peak_high": 96.15,
-      "max_drawdown_from_peak_close_pct": 9.24,
-      "current_close": 89.38,
-      "as_of_date": "2026-11-23",
-      "inside_bar_dates": [
-        "2026-11-17",
-        "2026-11-20"
-      ],
-      "latest_inside_bar_date": "2026-11-20",
-      "name": "Sai Silks (Kalamandir) Ltd",
-      "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-11-24"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "AFFLE",
@@ -1376,8 +1454,8 @@
       "peak_date": "2026-11-05",
       "peak_high": 1658.0,
       "max_drawdown_from_peak_close_pct": 4.91,
-      "current_close": 1647.3,
-      "as_of_date": "2026-11-30",
+      "current_close": 1632.0,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-11",
         "2026-11-12",
@@ -1386,8 +1464,8 @@
       "latest_inside_bar_date": "2026-11-19",
       "name": "Affle India Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "BAJEL",
@@ -1400,19 +1478,20 @@
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-27",
       "peak_high": 175.68,
-      "max_drawdown_from_peak_close_pct": 12.83,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "max_drawdown_from_peak_close_pct": 14.3,
+      "current_close": 150.55,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-11",
         "2026-11-13",
-        "2026-11-19"
+        "2026-11-19",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-19",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Bajel Projects Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "HINDOILEXP",
@@ -1420,23 +1499,24 @@
       "expansion_pct_gain": 10.53,
       "expansion_close": 212.66,
       "expansion_volume": 19921541,
-      "volume_ema50_at_expansion": 1817975,
+      "volume_ema50_at_expansion": 1817976,
       "volume_multiple": 10.96,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-18",
       "peak_high": 238.89,
       "max_drawdown_from_peak_close_pct": 10.83,
-      "current_close": 233.92,
-      "as_of_date": "2026-11-30",
+      "current_close": 227.14,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-25",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-27",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Hindustan Oil Exploration Company Limited",
       "category": "smallcap",
       "first_seen_asof": "2026-11-25",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "GOCOLORS",
@@ -1444,50 +1524,24 @@
       "expansion_pct_gain": 8.74,
       "expansion_close": 264.26,
       "expansion_volume": 8320296,
-      "volume_ema50_at_expansion": 763075,
+      "volume_ema50_at_expansion": 763076,
       "volume_multiple": 10.9,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-03",
       "peak_high": 285.0,
       "max_drawdown_from_peak_close_pct": 7.28,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 268.4,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-12",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-11-30"
       ],
-      "latest_inside_bar_date": "2026-11-26",
+      "latest_inside_bar_date": "2026-11-30",
       "name": "Go Fashion (India) Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
-    },
-    {
-      "symbol": "TARIL",
-      "expansion_date": "2026-10-14",
-      "expansion_pct_gain": 14.97,
-      "expansion_close": 349.5,
-      "expansion_volume": 69007422,
-      "volume_ema50_at_expansion": 6545875,
-      "volume_multiple": 10.54,
-      "yearly_high_volume_checked": false,
-      "peak_date": "2026-10-14",
-      "peak_high": 360.8,
-      "max_drawdown_from_peak_close_pct": 19.78,
-      "current_close": 289.45,
-      "as_of_date": "2026-11-23",
-      "inside_bar_dates": [
-        "2026-10-26",
-        "2026-10-28",
-        "2026-10-29",
-        "2026-11-02",
-        "2026-11-12"
-      ],
-      "latest_inside_bar_date": "2026-11-12",
-      "name": "Transformers & Rectifiers India Ltd",
-      "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-11-24"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "ICIL",
@@ -1495,7 +1549,7 @@
       "expansion_pct_gain": 12.53,
       "expansion_close": 525.35,
       "expansion_volume": 10660360,
-      "volume_ema50_at_expansion": 1018072,
+      "volume_ema50_at_expansion": 1018074,
       "volume_multiple": 10.47,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-11",
@@ -1511,7 +1565,7 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "Indo Count Industries Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
+      "first_seen_asof": "2026-11-25",
       "last_seen_asof": "2026-11-29"
     },
     {
@@ -1520,22 +1574,23 @@
       "expansion_pct_gain": 16.61,
       "expansion_close": 165.24,
       "expansion_volume": 2784640,
-      "volume_ema50_at_expansion": 268055,
+      "volume_ema50_at_expansion": 268059,
       "volume_multiple": 10.39,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-02",
       "peak_high": 170.04,
       "max_drawdown_from_peak_close_pct": 16.08,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 150.73,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
-        "2026-11-12"
+        "2026-11-12",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-12",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Bharat Wire Ropes Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "MSUMI",
@@ -1543,14 +1598,14 @@
       "expansion_pct_gain": 10.36,
       "expansion_close": 38.78,
       "expansion_volume": 178574636,
-      "volume_ema50_at_expansion": 17231630,
+      "volume_ema50_at_expansion": 17231636,
       "volume_multiple": 10.36,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-05",
       "peak_high": 40.25,
       "max_drawdown_from_peak_close_pct": 3.38,
-      "current_close": 42.22,
-      "as_of_date": "2026-11-30",
+      "current_close": 41.22,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-18",
         "2026-11-25",
@@ -1559,8 +1614,8 @@
       "latest_inside_bar_date": "2026-11-30",
       "name": "Motherson Sumi Wiring India Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "SSWL",
@@ -1568,14 +1623,14 @@
       "expansion_pct_gain": 13.55,
       "expansion_close": 530.73,
       "expansion_volume": 36618655,
-      "volume_ema50_at_expansion": 3536419,
+      "volume_ema50_at_expansion": 3536420,
       "volume_multiple": 10.35,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-26",
       "peak_high": 557.11,
-      "max_drawdown_from_peak_close_pct": 14.87,
-      "current_close": 505.5,
-      "as_of_date": "2026-11-30",
+      "max_drawdown_from_peak_close_pct": 19.48,
+      "current_close": 448.6,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-16",
         "2026-11-20",
@@ -1585,8 +1640,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "Steel Strips Wheels Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "AVANTEL",
@@ -1594,14 +1649,14 @@
       "expansion_pct_gain": 14.38,
       "expansion_close": 160.22,
       "expansion_volume": 22877465,
-      "volume_ema50_at_expansion": 2246193,
-      "volume_multiple": 10.18,
+      "volume_ema50_at_expansion": 2246188,
+      "volume_multiple": 10.19,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-13",
       "peak_high": 168.6,
       "max_drawdown_from_peak_close_pct": 11.93,
-      "current_close": 150.14,
-      "as_of_date": "2026-11-30",
+      "current_close": 157.94,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-27"
       ],
@@ -1609,7 +1664,7 @@
       "name": "Avantel Ltd",
       "category": "smallcap",
       "first_seen_asof": "2026-11-27",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "TVSELECT",
@@ -1617,14 +1672,14 @@
       "expansion_pct_gain": 7.15,
       "expansion_close": 395.05,
       "expansion_volume": 1666205,
-      "volume_ema50_at_expansion": 164226,
+      "volume_ema50_at_expansion": 164225,
       "volume_multiple": 10.15,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-06",
       "peak_high": 416.25,
       "max_drawdown_from_peak_close_pct": 14.05,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 370.4,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-17",
         "2026-11-20",
@@ -1633,8 +1688,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "Tvs Electronics Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "GALAPREC",
@@ -1648,8 +1703,8 @@
       "peak_date": "2026-11-11",
       "peak_high": 1319.9,
       "max_drawdown_from_peak_close_pct": 17.07,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 1117.8,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-18",
         "2026-11-26"
@@ -1657,8 +1712,8 @@
       "latest_inside_bar_date": "2026-11-26",
       "name": "Gala Precision Engineering Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "ELECON",
@@ -1666,7 +1721,7 @@
       "expansion_pct_gain": 10.66,
       "expansion_close": 486.37,
       "expansion_volume": 23156626,
-      "volume_ema50_at_expansion": 2378282,
+      "volume_ema50_at_expansion": 2378279,
       "volume_multiple": 9.74,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-16",
@@ -1684,7 +1739,7 @@
       "latest_inside_bar_date": "2026-11-18",
       "name": "Elecon Engineering Company Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
+      "first_seen_asof": "2026-11-25",
       "last_seen_asof": "2026-11-29"
     },
     {
@@ -1693,14 +1748,14 @@
       "expansion_pct_gain": 9.37,
       "expansion_close": 538.35,
       "expansion_volume": 35960118,
-      "volume_ema50_at_expansion": 3724256,
+      "volume_ema50_at_expansion": 3724257,
       "volume_multiple": 9.66,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-29",
       "peak_high": 578.5,
       "max_drawdown_from_peak_close_pct": 19.78,
-      "current_close": 489.65,
-      "as_of_date": "2026-11-30",
+      "current_close": 490.85,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-09",
         "2026-11-11"
@@ -1708,8 +1763,8 @@
       "latest_inside_bar_date": "2026-11-11",
       "name": "Aeroflex Industries Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "GOODLUCK",
@@ -1717,7 +1772,7 @@
       "expansion_pct_gain": 13.21,
       "expansion_close": 566.35,
       "expansion_volume": 9109290,
-      "volume_ema50_at_expansion": 956119,
+      "volume_ema50_at_expansion": 956116,
       "volume_multiple": 9.53,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-15",
@@ -1733,7 +1788,7 @@
       "latest_inside_bar_date": "2026-11-19",
       "name": "Goodluck India Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
+      "first_seen_asof": "2026-11-25",
       "last_seen_asof": "2026-11-25"
     },
     {
@@ -1748,8 +1803,8 @@
       "peak_date": "2026-10-28",
       "peak_high": 195.0,
       "max_drawdown_from_peak_close_pct": 9.61,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 184.12,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-04",
         "2026-11-06",
@@ -1760,8 +1815,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "Indostar Capital Finance Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "BHARATSE",
@@ -1775,16 +1830,16 @@
       "peak_date": "2026-10-27",
       "peak_high": 213.67,
       "max_drawdown_from_peak_close_pct": 8.45,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 220.16,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-20"
       ],
       "latest_inside_bar_date": "2026-11-20",
       "name": "Bharat Seats Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "SSWL",
@@ -1792,14 +1847,14 @@
       "expansion_pct_gain": 19.99,
       "expansion_close": 467.41,
       "expansion_volume": 19900207,
-      "volume_ema50_at_expansion": 2186124,
+      "volume_ema50_at_expansion": 2186125,
       "volume_multiple": 9.1,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-26",
       "peak_high": 557.11,
-      "max_drawdown_from_peak_close_pct": 14.87,
-      "current_close": 505.5,
-      "as_of_date": "2026-11-30",
+      "max_drawdown_from_peak_close_pct": 19.48,
+      "current_close": 448.6,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-16",
         "2026-11-20",
@@ -1809,8 +1864,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "Steel Strips Wheels Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "SOLARA",
@@ -1818,14 +1873,14 @@
       "expansion_pct_gain": 7.38,
       "expansion_close": 696.7,
       "expansion_volume": 5696301,
-      "volume_ema50_at_expansion": 627664,
+      "volume_ema50_at_expansion": 627665,
       "volume_multiple": 9.08,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-16",
       "peak_high": 759.0,
       "max_drawdown_from_peak_close_pct": 19.85,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 637.65,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-10-29",
         "2026-11-17",
@@ -1834,8 +1889,8 @@
       "latest_inside_bar_date": "2026-11-26",
       "name": "Solara Active Pharma Sciences Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "IGIL",
@@ -1843,14 +1898,14 @@
       "expansion_pct_gain": 10.0,
       "expansion_close": 353.2,
       "expansion_volume": 7582399,
-      "volume_ema50_at_expansion": 835838,
+      "volume_ema50_at_expansion": 835844,
       "volume_multiple": 9.07,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-27",
       "peak_high": 419.0,
       "max_drawdown_from_peak_close_pct": 6.31,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 470.95,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-04",
         "2026-11-18",
@@ -1859,8 +1914,8 @@
       "latest_inside_bar_date": "2026-11-23",
       "name": "International Gemmological Institute (India) Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "DALMIASUG",
@@ -1868,22 +1923,22 @@
       "expansion_pct_gain": 16.55,
       "expansion_close": 483.55,
       "expansion_volume": 5901758,
-      "volume_ema50_at_expansion": 652519,
+      "volume_ema50_at_expansion": 652520,
       "volume_multiple": 9.04,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-05",
       "peak_high": 498.0,
       "max_drawdown_from_peak_close_pct": 11.3,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 507.95,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-16"
       ],
       "latest_inside_bar_date": "2026-11-16",
       "name": "Dalmia Bharat Sugar And Industries Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "INFOBEAN",
@@ -1897,16 +1952,17 @@
       "peak_date": "2026-11-06",
       "peak_high": 172.4,
       "max_drawdown_from_peak_close_pct": 12.73,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 152.01,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
-        "2026-11-09"
+        "2026-11-09",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-09",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "InfoBeans Technologies Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "DEEPAKFERT",
@@ -1914,14 +1970,14 @@
       "expansion_pct_gain": 7.21,
       "expansion_close": 1352.8,
       "expansion_volume": 3695058,
-      "volume_ema50_at_expansion": 416960,
+      "volume_ema50_at_expansion": 416961,
       "volume_multiple": 8.86,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-18",
       "peak_high": 1493.8,
       "max_drawdown_from_peak_close_pct": 7.04,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 1519.3,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-27"
       ],
@@ -1929,7 +1985,7 @@
       "name": "Deepak Fertilizers And Petrochemicals Corporation Limited",
       "category": "smallcap",
       "first_seen_asof": "2026-11-27",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "PARACABLES",
@@ -1937,22 +1993,69 @@
       "expansion_pct_gain": 9.91,
       "expansion_close": 65.55,
       "expansion_volume": 41228598,
-      "volume_ema50_at_expansion": 4733191,
+      "volume_ema50_at_expansion": 4733193,
       "volume_multiple": 8.71,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-27",
       "peak_high": 69.7,
       "max_drawdown_from_peak_close_pct": 19.23,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 60.85,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
-        "2026-11-09"
+        "2026-11-09",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-09",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Paramount Communications Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
+    },
+    {
+      "symbol": "ACUTAAS",
+      "expansion_date": "2026-10-27",
+      "expansion_pct_gain": 13.27,
+      "expansion_close": 3793.3,
+      "expansion_volume": 4746620,
+      "volume_ema50_at_expansion": 552550,
+      "volume_multiple": 8.59,
+      "yearly_high_volume_checked": false,
+      "peak_date": "2026-11-02",
+      "peak_high": 4045.3,
+      "max_drawdown_from_peak_close_pct": 6.79,
+      "current_close": 4115.0,
+      "as_of_date": "2026-12-01",
+      "inside_bar_dates": [
+        "2026-12-01"
+      ],
+      "latest_inside_bar_date": "2026-12-01",
+      "name": "Acutaas Chemicals Ltd",
+      "category": "smallcap",
+      "first_seen_asof": "2026-12-01",
+      "last_seen_asof": "2026-12-02"
+    },
+    {
+      "symbol": "AJMERA",
+      "expansion_date": "2026-11-20",
+      "expansion_pct_gain": 11.84,
+      "expansion_close": 149.29,
+      "expansion_volume": 6570674,
+      "volume_ema50_at_expansion": 779469,
+      "volume_multiple": 8.43,
+      "yearly_high_volume_checked": false,
+      "peak_date": "2026-11-23",
+      "peak_high": 169.77,
+      "max_drawdown_from_peak_close_pct": 7.17,
+      "current_close": 157.6,
+      "as_of_date": "2026-12-01",
+      "inside_bar_dates": [
+        "2026-11-30"
+      ],
+      "latest_inside_bar_date": "2026-11-30",
+      "name": "Ajmera Realty & Infra India Limited",
+      "category": "smallcap",
+      "first_seen_asof": "2026-11-30",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "JISLJALEQS",
@@ -1960,7 +2063,7 @@
       "expansion_pct_gain": 8.2,
       "expansion_close": 25.08,
       "expansion_volume": 44359622,
-      "volume_ema50_at_expansion": 5278413,
+      "volume_ema50_at_expansion": 5278417,
       "volume_multiple": 8.4,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-02",
@@ -1974,32 +2077,55 @@
       "latest_inside_bar_date": "2026-11-11",
       "name": "Jain Irrigation Systems Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
+      "first_seen_asof": "2026-11-25",
       "last_seen_asof": "2026-11-25"
     },
     {
-      "symbol": "KALAMANDIR",
-      "expansion_date": "2026-11-04",
-      "expansion_pct_gain": 9.1,
-      "expansion_close": 73.7,
-      "expansion_volume": 5768093,
-      "volume_ema50_at_expansion": 701936,
-      "volume_multiple": 8.22,
+      "symbol": "ACI",
+      "expansion_date": "2026-11-13",
+      "expansion_pct_gain": 6.64,
+      "expansion_close": 455.05,
+      "expansion_volume": 4081958,
+      "volume_ema50_at_expansion": 492540,
+      "volume_multiple": 8.29,
       "yearly_high_volume_checked": false,
-      "peak_date": "2026-11-09",
-      "peak_high": 96.15,
-      "max_drawdown_from_peak_close_pct": 9.24,
-      "current_close": 89.38,
-      "as_of_date": "2026-11-23",
+      "peak_date": "2026-11-13",
+      "peak_high": 464.9,
+      "max_drawdown_from_peak_close_pct": 8.87,
+      "current_close": 440.7,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
-        "2026-11-17",
-        "2026-11-20"
+        "2026-11-30",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-20",
-      "name": "Sai Silks (Kalamandir) Ltd",
+      "latest_inside_bar_date": "2026-12-01",
+      "name": "Archean Chemical Industries Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-11-24"
+      "first_seen_asof": "2026-11-30",
+      "last_seen_asof": "2026-12-02"
+    },
+    {
+      "symbol": "ASHOKA",
+      "expansion_date": "2026-11-18",
+      "expansion_pct_gain": 6.58,
+      "expansion_close": 115.2,
+      "expansion_volume": 37934887,
+      "volume_ema50_at_expansion": 4623636,
+      "volume_multiple": 8.2,
+      "yearly_high_volume_checked": false,
+      "peak_date": "2026-11-23",
+      "peak_high": 119.5,
+      "max_drawdown_from_peak_close_pct": 5.1,
+      "current_close": 114.96,
+      "as_of_date": "2026-12-01",
+      "inside_bar_dates": [
+        "2026-12-01"
+      ],
+      "latest_inside_bar_date": "2026-12-01",
+      "name": "Ashoka Buildcon Limited",
+      "category": "smallcap",
+      "first_seen_asof": "2026-12-01",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "JAICORPLTD",
@@ -2007,14 +2133,14 @@
       "expansion_pct_gain": 7.49,
       "expansion_close": 98.86,
       "expansion_volume": 50833549,
-      "volume_ema50_at_expansion": 6270215,
+      "volume_ema50_at_expansion": 6270236,
       "volume_multiple": 8.11,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-19",
       "peak_high": 101.95,
       "max_drawdown_from_peak_close_pct": 15.49,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 88.57,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-10-27",
         "2026-11-02",
@@ -2023,8 +2149,8 @@
       "latest_inside_bar_date": "2026-11-25",
       "name": "Jai Corp Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "IDBI",
@@ -2032,7 +2158,7 @@
       "expansion_pct_gain": 8.98,
       "expansion_close": 90.39,
       "expansion_volume": 148602851,
-      "volume_ema50_at_expansion": 18569720,
+      "volume_ema50_at_expansion": 18569834,
       "volume_multiple": 8.0,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-14",
@@ -2048,7 +2174,7 @@
       "latest_inside_bar_date": "2026-11-12",
       "name": "Idbi Bank Limited",
       "category": "midcap",
-      "first_seen_asof": "2026-11-24",
+      "first_seen_asof": "2026-11-25",
       "last_seen_asof": "2026-11-29"
     },
     {
@@ -2057,14 +2183,14 @@
       "expansion_pct_gain": 10.62,
       "expansion_close": 242.34,
       "expansion_volume": 58622777,
-      "volume_ema50_at_expansion": 7361692,
+      "volume_ema50_at_expansion": 7361726,
       "volume_multiple": 7.96,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-04",
       "peak_high": 267.42,
       "max_drawdown_from_peak_close_pct": 9.77,
-      "current_close": 286.78,
-      "as_of_date": "2026-11-30",
+      "current_close": 283.0,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-09",
         "2026-11-13",
@@ -2074,8 +2200,8 @@
       "latest_inside_bar_date": "2026-11-25",
       "name": "Welspun Living Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "KROSS",
@@ -2083,14 +2209,14 @@
       "expansion_pct_gain": 9.39,
       "expansion_close": 297.55,
       "expansion_volume": 16618665,
-      "volume_ema50_at_expansion": 2107118,
+      "volume_ema50_at_expansion": 2107117,
       "volume_multiple": 7.89,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-19",
       "peak_high": 326.4,
       "max_drawdown_from_peak_close_pct": 18.0,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 278.65,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-10-28",
         "2026-11-03",
@@ -2101,35 +2227,8 @@
       "latest_inside_bar_date": "2026-11-26",
       "name": "Kross Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
-    },
-    {
-      "symbol": "ADSL",
-      "expansion_date": "2026-10-09",
-      "expansion_pct_gain": 11.74,
-      "expansion_close": 109.97,
-      "expansion_volume": 4125965,
-      "volume_ema50_at_expansion": 536181,
-      "volume_multiple": 7.7,
-      "yearly_high_volume_checked": false,
-      "peak_date": "2026-10-09",
-      "peak_high": 115.4,
-      "max_drawdown_from_peak_close_pct": 17.68,
-      "current_close": 101.65,
-      "as_of_date": "2026-11-23",
-      "inside_bar_dates": [
-        "2026-10-26",
-        "2026-10-30",
-        "2026-11-02",
-        "2026-11-13",
-        "2026-11-23"
-      ],
-      "latest_inside_bar_date": "2026-11-23",
-      "name": "Allied Digital Services Limited",
-      "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-11-24"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "PARAGMILK",
@@ -2137,14 +2236,14 @@
       "expansion_pct_gain": 10.88,
       "expansion_close": 323.75,
       "expansion_volume": 21723500,
-      "volume_ema50_at_expansion": 2843005,
+      "volume_ema50_at_expansion": 2843012,
       "volume_multiple": 7.64,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-06",
       "peak_high": 336.99,
       "max_drawdown_from_peak_close_pct": 6.39,
-      "current_close": 319.93,
-      "as_of_date": "2026-11-30",
+      "current_close": 339.35,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-20",
         "2026-11-27"
@@ -2152,8 +2251,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "Parag Milk Foods Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "PARAGMILK",
@@ -2161,14 +2260,14 @@
       "expansion_pct_gain": 17.02,
       "expansion_close": 291.98,
       "expansion_volume": 15394904,
-      "volume_ema50_at_expansion": 2072373,
+      "volume_ema50_at_expansion": 2072379,
       "volume_multiple": 7.43,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-06",
       "peak_high": 336.99,
       "max_drawdown_from_peak_close_pct": 6.39,
-      "current_close": 319.93,
-      "as_of_date": "2026-11-30",
+      "current_close": 339.35,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-20",
         "2026-11-27"
@@ -2176,8 +2275,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "Parag Milk Foods Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "TIPSMUSIC",
@@ -2185,23 +2284,24 @@
       "expansion_pct_gain": 9.13,
       "expansion_close": 740.41,
       "expansion_volume": 4468460,
-      "volume_ema50_at_expansion": 611431,
+      "volume_ema50_at_expansion": 611433,
       "volume_multiple": 7.31,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-19",
       "peak_high": 778.18,
       "max_drawdown_from_peak_close_pct": 7.87,
-      "current_close": 766.25,
-      "as_of_date": "2026-11-30",
+      "current_close": 777.8,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-20",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-27",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Tips Music Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "HINDOILEXP",
@@ -2209,24 +2309,48 @@
       "expansion_pct_gain": 10.23,
       "expansion_close": 188.79,
       "expansion_volume": 7494966,
-      "volume_ema50_at_expansion": 1041428,
+      "volume_ema50_at_expansion": 1041429,
       "volume_multiple": 7.2,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-18",
       "peak_high": 238.89,
       "max_drawdown_from_peak_close_pct": 10.83,
-      "current_close": 233.92,
-      "as_of_date": "2026-11-30",
+      "current_close": 227.14,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-20",
         "2026-11-25",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-27",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Hindustan Oil Exploration Company Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
+    },
+    {
+      "symbol": "TATATECH",
+      "expansion_date": "2026-11-19",
+      "expansion_pct_gain": 7.16,
+      "expansion_close": 703.75,
+      "expansion_volume": 8544689,
+      "volume_ema50_at_expansion": 1194136,
+      "volume_multiple": 7.16,
+      "yearly_high_volume_checked": false,
+      "peak_date": "2026-11-20",
+      "peak_high": 735.75,
+      "max_drawdown_from_peak_close_pct": 5.9,
+      "current_close": 710.6,
+      "as_of_date": "2026-12-01",
+      "inside_bar_dates": [
+        "2026-12-01"
+      ],
+      "latest_inside_bar_date": "2026-12-01",
+      "name": "Tata Technologies Ltd",
+      "category": "midcap",
+      "first_seen_asof": "2026-12-01",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "MBEL",
@@ -2234,14 +2358,14 @@
       "expansion_pct_gain": 11.82,
       "expansion_close": 290.35,
       "expansion_volume": 8234249,
-      "volume_ema50_at_expansion": 1178038,
+      "volume_ema50_at_expansion": 1178042,
       "volume_multiple": 6.99,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-05",
       "peak_high": 304.8,
       "max_drawdown_from_peak_close_pct": 10.56,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 280.4,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-13",
         "2026-11-19"
@@ -2249,8 +2373,31 @@
       "latest_inside_bar_date": "2026-11-19",
       "name": "M & B Engineering Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
+    },
+    {
+      "symbol": "UNOMINDA",
+      "expansion_date": "2026-11-05",
+      "expansion_pct_gain": 11.54,
+      "expansion_close": 1335.0,
+      "expansion_volume": 6207957,
+      "volume_ema50_at_expansion": 894210,
+      "volume_multiple": 6.94,
+      "yearly_high_volume_checked": false,
+      "peak_date": "2026-11-11",
+      "peak_high": 1406.5,
+      "max_drawdown_from_peak_close_pct": 4.16,
+      "current_close": 1374.6,
+      "as_of_date": "2026-12-01",
+      "inside_bar_dates": [
+        "2026-11-30"
+      ],
+      "latest_inside_bar_date": "2026-11-30",
+      "name": "Uno Minda Ltd",
+      "category": "midcap",
+      "first_seen_asof": "2026-11-30",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "AEGISLOG",
@@ -2258,14 +2405,14 @@
       "expansion_pct_gain": 7.0,
       "expansion_close": 1177.1,
       "expansion_volume": 11058226,
-      "volume_ema50_at_expansion": 1597439,
+      "volume_ema50_at_expansion": 1597437,
       "volume_multiple": 6.92,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-04",
       "peak_high": 1259.1,
       "max_drawdown_from_peak_close_pct": 9.37,
-      "current_close": 1286.5,
-      "as_of_date": "2026-11-30",
+      "current_close": 1280.6,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-16",
         "2026-11-23"
@@ -2273,33 +2420,8 @@
       "latest_inside_bar_date": "2026-11-23",
       "name": "Aegis Logistics Ltd",
       "category": "midcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
-    },
-    {
-      "symbol": "INFOBEAN",
-      "expansion_date": "2026-10-09",
-      "expansion_pct_gain": 6.86,
-      "expansion_close": 156.19,
-      "expansion_volume": 3935996,
-      "volume_ema50_at_expansion": 570685,
-      "volume_multiple": 6.9,
-      "yearly_high_volume_checked": false,
-      "peak_date": "2026-10-14",
-      "peak_high": 165.0,
-      "max_drawdown_from_peak_close_pct": 16.79,
-      "current_close": 158.14,
-      "as_of_date": "2026-11-23",
-      "inside_bar_dates": [
-        "2026-10-21",
-        "2026-11-04",
-        "2026-11-09"
-      ],
-      "latest_inside_bar_date": "2026-11-09",
-      "name": "InfoBeans Technologies Ltd",
-      "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-11-24"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "KROSS",
@@ -2307,7 +2429,7 @@
       "expansion_pct_gain": 11.67,
       "expansion_close": 272.25,
       "expansion_volume": 10379437,
-      "volume_ema50_at_expansion": 1506633,
+      "volume_ema50_at_expansion": 1506632,
       "volume_multiple": 6.89,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-19",
@@ -2325,7 +2447,7 @@
       "latest_inside_bar_date": "2026-11-26",
       "name": "Kross Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
+      "first_seen_asof": "2026-11-25",
       "last_seen_asof": "2026-11-29"
     },
     {
@@ -2334,22 +2456,22 @@
       "expansion_pct_gain": 7.61,
       "expansion_close": 694.18,
       "expansion_volume": 7249302,
-      "volume_ema50_at_expansion": 1054798,
+      "volume_ema50_at_expansion": 1054799,
       "volume_multiple": 6.87,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-05",
       "peak_high": 726.99,
       "max_drawdown_from_peak_close_pct": 4.56,
-      "current_close": 782.75,
-      "as_of_date": "2026-11-30",
+      "current_close": 809.3,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-23"
       ],
       "latest_inside_bar_date": "2026-11-23",
       "name": "Ramkrishna Forgings Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "PGEL",
@@ -2357,22 +2479,23 @@
       "expansion_pct_gain": 7.16,
       "expansion_close": 536.4,
       "expansion_volume": 12380304,
-      "volume_ema50_at_expansion": 1830061,
+      "volume_ema50_at_expansion": 1830072,
       "volume_multiple": 6.76,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-02",
       "peak_high": 547.0,
       "max_drawdown_from_peak_close_pct": 2.67,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 575.5,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
-        "2026-11-18"
+        "2026-11-18",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-18",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Pg Electroplast Limited",
       "category": "smallcap",
       "first_seen_asof": "2026-11-25",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "ORKLAINDIA",
@@ -2386,8 +2509,8 @@
       "peak_date": "2026-11-05",
       "peak_high": 586.0,
       "max_drawdown_from_peak_close_pct": 10.85,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 533.05,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-25",
         "2026-11-27"
@@ -2396,7 +2519,7 @@
       "name": "Orkla India Ltd",
       "category": "smallcap",
       "first_seen_asof": "2026-11-25",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "MRPL",
@@ -2404,14 +2527,14 @@
       "expansion_pct_gain": 12.55,
       "expansion_close": 182.61,
       "expansion_volume": 113992434,
-      "volume_ema50_at_expansion": 17065378,
+      "volume_ema50_at_expansion": 17065368,
       "volume_multiple": 6.68,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-28",
       "peak_high": 190.72,
-      "max_drawdown_from_peak_close_pct": 13.65,
-      "current_close": 164.9,
-      "as_of_date": "2026-11-30",
+      "max_drawdown_from_peak_close_pct": 13.89,
+      "current_close": 164.22,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-19",
         "2026-11-20",
@@ -2421,8 +2544,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "Mangalore Refinery And Petrochemicals Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "TTML",
@@ -2430,7 +2553,7 @@
       "expansion_pct_gain": 12.57,
       "expansion_close": 39.77,
       "expansion_volume": 185092017,
-      "volume_ema50_at_expansion": 27842827,
+      "volume_ema50_at_expansion": 27842842,
       "volume_multiple": 6.65,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-06",
@@ -2445,7 +2568,7 @@
       "latest_inside_bar_date": "2026-11-19",
       "name": "Tata Teleservices (maharashtra) Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
+      "first_seen_asof": "2026-11-25",
       "last_seen_asof": "2026-11-25"
     },
     {
@@ -2454,14 +2577,14 @@
       "expansion_pct_gain": 8.95,
       "expansion_close": 851.85,
       "expansion_volume": 19084943,
-      "volume_ema50_at_expansion": 2897739,
+      "volume_ema50_at_expansion": 2897745,
       "volume_multiple": 6.59,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-02",
       "peak_high": 911.25,
       "max_drawdown_from_peak_close_pct": 3.54,
-      "current_close": 918.9,
-      "as_of_date": "2026-11-30",
+      "current_close": 942.5,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-03",
         "2026-11-06",
@@ -2471,8 +2594,8 @@
       "latest_inside_bar_date": "2026-11-25",
       "name": "Sona BLW Precision Forgings Ltd",
       "category": "midcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "ZAGGLE",
@@ -2480,22 +2603,24 @@
       "expansion_pct_gain": 8.79,
       "expansion_close": 164.78,
       "expansion_volume": 12645009,
-      "volume_ema50_at_expansion": 1966606,
+      "volume_ema50_at_expansion": 1966610,
       "volume_multiple": 6.43,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-27",
       "peak_high": 171.73,
       "max_drawdown_from_peak_close_pct": 13.18,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 162.55,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
-        "2026-11-12"
+        "2026-11-12",
+        "2026-11-30",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-12",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Zaggle Prepaid Ocean Services Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "FINCABLES",
@@ -2503,14 +2628,14 @@
       "expansion_pct_gain": 12.96,
       "expansion_close": 1232.4,
       "expansion_volume": 6829626,
-      "volume_ema50_at_expansion": 1067557,
+      "volume_ema50_at_expansion": 1067558,
       "volume_multiple": 6.4,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-09",
       "peak_high": 1324.0,
       "max_drawdown_from_peak_close_pct": 12.95,
-      "current_close": 1207.1,
-      "as_of_date": "2026-11-30",
+      "current_close": 1216.4,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-20"
       ],
@@ -2518,7 +2643,7 @@
       "name": "Finolex Cables Limited",
       "category": "smallcap",
       "first_seen_asof": "2026-11-25",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "MAHLOG",
@@ -2532,41 +2657,18 @@
       "peak_date": "2026-10-27",
       "peak_high": 444.6,
       "max_drawdown_from_peak_close_pct": 19.85,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 367.95,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-11",
-        "2026-11-18"
+        "2026-11-18",
+        "2026-11-30"
       ],
-      "latest_inside_bar_date": "2026-11-18",
+      "latest_inside_bar_date": "2026-11-30",
       "name": "Mahindra Logistics Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
-    },
-    {
-      "symbol": "KALAMANDIR",
-      "expansion_date": "2026-11-05",
-      "expansion_pct_gain": 10.05,
-      "expansion_close": 81.11,
-      "expansion_volume": 5583960,
-      "volume_ema50_at_expansion": 893388,
-      "volume_multiple": 6.25,
-      "yearly_high_volume_checked": false,
-      "peak_date": "2026-11-09",
-      "peak_high": 96.15,
-      "max_drawdown_from_peak_close_pct": 9.24,
-      "current_close": 89.38,
-      "as_of_date": "2026-11-23",
-      "inside_bar_dates": [
-        "2026-11-17",
-        "2026-11-20"
-      ],
-      "latest_inside_bar_date": "2026-11-20",
-      "name": "Sai Silks (Kalamandir) Ltd",
-      "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-11-24"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "SBFC",
@@ -2574,14 +2676,14 @@
       "expansion_pct_gain": 9.63,
       "expansion_close": 90.49,
       "expansion_volume": 13888705,
-      "volume_ema50_at_expansion": 2233671,
+      "volume_ema50_at_expansion": 2233676,
       "volume_multiple": 6.22,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-28",
       "peak_high": 92.0,
-      "max_drawdown_from_peak_close_pct": 8.29,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "max_drawdown_from_peak_close_pct": 8.86,
+      "current_close": 83.85,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-09",
         "2026-11-11",
@@ -2592,8 +2694,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "SBFC Finance Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "SHAREINDIA",
@@ -2601,14 +2703,14 @@
       "expansion_pct_gain": 8.19,
       "expansion_close": 183.77,
       "expansion_volume": 22113365,
-      "volume_ema50_at_expansion": 3556311,
+      "volume_ema50_at_expansion": 3556322,
       "volume_multiple": 6.22,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-03",
       "peak_high": 194.57,
       "max_drawdown_from_peak_close_pct": 11.14,
-      "current_close": 172.89,
-      "as_of_date": "2026-11-30",
+      "current_close": 179.13,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-16",
         "2026-11-20",
@@ -2617,8 +2719,8 @@
       "latest_inside_bar_date": "2026-11-25",
       "name": "Share India Securities Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "TECHNOE",
@@ -2626,23 +2728,24 @@
       "expansion_pct_gain": 6.6,
       "expansion_close": 942.75,
       "expansion_volume": 1446522,
-      "volume_ema50_at_expansion": 232966,
+      "volume_ema50_at_expansion": 232965,
       "volume_multiple": 6.21,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-12",
       "peak_high": 1024.0,
       "max_drawdown_from_peak_close_pct": 12.64,
-      "current_close": 895.05,
-      "as_of_date": "2026-11-30",
+      "current_close": 903.1,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-20",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-30",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Techno Electric & Engineering Company Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "ENGINERSIN",
@@ -2650,25 +2753,49 @@
       "expansion_pct_gain": 15.01,
       "expansion_close": 288.21,
       "expansion_volume": 35882204,
-      "volume_ema50_at_expansion": 5972252,
+      "volume_ema50_at_expansion": 5972257,
       "volume_multiple": 6.01,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-05",
       "peak_high": 308.8,
       "max_drawdown_from_peak_close_pct": 6.59,
-      "current_close": 300.15,
-      "as_of_date": "2026-11-30",
+      "current_close": 308.5,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-12",
         "2026-11-13",
         "2026-11-23",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-26",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Engineers India Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
+    },
+    {
+      "symbol": "PRINCEPIPE",
+      "expansion_date": "2026-11-04",
+      "expansion_pct_gain": 7.92,
+      "expansion_close": 297.75,
+      "expansion_volume": 2955408,
+      "volume_ema50_at_expansion": 492582,
+      "volume_multiple": 6.0,
+      "yearly_high_volume_checked": false,
+      "peak_date": "2026-11-05",
+      "peak_high": 325.9,
+      "max_drawdown_from_peak_close_pct": 13.75,
+      "current_close": 287.55,
+      "as_of_date": "2026-12-01",
+      "inside_bar_dates": [
+        "2026-11-30"
+      ],
+      "latest_inside_bar_date": "2026-11-30",
+      "name": "Prince Pipes & Fittings Ltd",
+      "category": "smallcap",
+      "first_seen_asof": "2026-11-30",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "KSHINTL",
@@ -2682,8 +2809,8 @@
       "peak_date": "2026-11-05",
       "peak_high": 1097.0,
       "max_drawdown_from_peak_close_pct": 9.53,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 1013.7,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-13",
         "2026-11-19",
@@ -2692,8 +2819,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "KSH International Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "KALYANKJIL",
@@ -2701,7 +2828,7 @@
       "expansion_pct_gain": 8.63,
       "expansion_close": 663.75,
       "expansion_volume": 64553190,
-      "volume_ema50_at_expansion": 10997770,
+      "volume_ema50_at_expansion": 10997768,
       "volume_multiple": 5.87,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-16",
@@ -2716,36 +2843,7 @@
       "name": "Kalyan Jewellers India Ltd",
       "category": "midcap",
       "first_seen_asof": "2026-11-30",
-      "last_seen_asof": "2026-12-01"
-    },
-    {
-      "symbol": "JAIBALAJI",
-      "expansion_date": "2026-10-15",
-      "expansion_pct_gain": 7.99,
-      "expansion_close": 74.91,
-      "expansion_volume": 6019636,
-      "volume_ema50_at_expansion": 1031613,
-      "volume_multiple": 5.84,
-      "yearly_high_volume_checked": false,
-      "peak_date": "2026-10-15",
-      "peak_high": 76.3,
-      "max_drawdown_from_peak_close_pct": 19.36,
-      "current_close": 62.47,
-      "as_of_date": "2026-11-23",
-      "inside_bar_dates": [
-        "2026-10-28",
-        "2026-10-29",
-        "2026-11-04",
-        "2026-11-09",
-        "2026-11-12",
-        "2026-11-19",
-        "2026-11-20"
-      ],
-      "latest_inside_bar_date": "2026-11-20",
-      "name": "Jai Balaji Industries Limited",
-      "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-11-24"
+      "last_seen_asof": "2026-11-30"
     },
     {
       "symbol": "VINCOFE",
@@ -2753,14 +2851,14 @@
       "expansion_pct_gain": 9.99,
       "expansion_close": 168.73,
       "expansion_volume": 11671022,
-      "volume_ema50_at_expansion": 1999176,
+      "volume_ema50_at_expansion": 1999193,
       "volume_multiple": 5.84,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-05",
       "peak_high": 172.51,
       "max_drawdown_from_peak_close_pct": 14.1,
-      "current_close": 149.83,
-      "as_of_date": "2026-11-30",
+      "current_close": 151.68,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-20",
         "2026-11-25",
@@ -2769,8 +2867,8 @@
       "latest_inside_bar_date": "2026-11-30",
       "name": "Vintage Coffee & Beverages Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "GUFICBIO",
@@ -2784,17 +2882,18 @@
       "peak_date": "2026-11-11",
       "peak_high": 493.95,
       "max_drawdown_from_peak_close_pct": 16.32,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 430.75,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-17",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-27",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Gufic Biosciences Limited",
       "category": "smallcap",
       "first_seen_asof": "2026-11-25",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "EMCURE",
@@ -2802,7 +2901,7 @@
       "expansion_pct_gain": 9.3,
       "expansion_close": 2160.4,
       "expansion_volume": 1190484,
-      "volume_ema50_at_expansion": 210407,
+      "volume_ema50_at_expansion": 210408,
       "volume_multiple": 5.66,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-09",
@@ -2821,58 +2920,30 @@
       "last_seen_asof": "2026-11-29"
     },
     {
-      "symbol": "RSYSTEMS",
-      "expansion_date": "2026-10-09",
-      "expansion_pct_gain": 12.95,
-      "expansion_close": 274.3,
-      "expansion_volume": 33296077,
-      "volume_ema50_at_expansion": 5988280,
-      "volume_multiple": 5.56,
-      "yearly_high_volume_checked": false,
-      "peak_date": "2026-10-09",
-      "peak_high": 284.6,
-      "max_drawdown_from_peak_close_pct": 16.25,
-      "current_close": 238.35,
-      "as_of_date": "2026-11-23",
-      "inside_bar_dates": [
-        "2026-10-16",
-        "2026-10-27",
-        "2026-10-29",
-        "2026-11-03",
-        "2026-11-05",
-        "2026-11-17",
-        "2026-11-20"
-      ],
-      "latest_inside_bar_date": "2026-11-20",
-      "name": "R Systems International Limited",
-      "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-11-24"
-    },
-    {
       "symbol": "ROLEXRINGS",
       "expansion_date": "2026-11-04",
       "expansion_pct_gain": 11.89,
       "expansion_close": 188.82,
       "expansion_volume": 15339801,
-      "volume_ema50_at_expansion": 2783915,
+      "volume_ema50_at_expansion": 2783925,
       "volume_multiple": 5.51,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-11",
       "peak_high": 214.6,
       "max_drawdown_from_peak_close_pct": 11.98,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 192.25,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-13",
         "2026-11-23",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-26",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Rolex Rings Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "RITES",
@@ -2895,8 +2966,8 @@
       "latest_inside_bar_date": "2026-11-26",
       "name": "Rites Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-11-30"
     },
     {
       "symbol": "APOLLO",
@@ -2910,8 +2981,8 @@
       "peak_date": "2026-10-27",
       "peak_high": 447.0,
       "max_drawdown_from_peak_close_pct": 11.01,
-      "current_close": 435.5,
-      "as_of_date": "2026-11-27",
+      "current_close": 437.5,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-16",
         "2026-11-19"
@@ -2920,7 +2991,7 @@
       "name": "Apollo Micro Systems Ltd",
       "category": "smallcap",
       "first_seen_asof": "2026-11-27",
-      "last_seen_asof": "2026-11-29"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "DATAPATTNS",
@@ -2928,14 +2999,14 @@
       "expansion_pct_gain": 6.83,
       "expansion_close": 4025.0,
       "expansion_volume": 3663560,
-      "volume_ema50_at_expansion": 679626,
+      "volume_ema50_at_expansion": 679628,
       "volume_multiple": 5.39,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-13",
       "peak_high": 4324.4,
       "max_drawdown_from_peak_close_pct": 4.93,
-      "current_close": 4295.2,
-      "as_of_date": "2026-11-30",
+      "current_close": 4420.0,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-17",
         "2026-11-25",
@@ -2945,8 +3016,8 @@
       "latest_inside_bar_date": "2026-11-30",
       "name": "Data Patterns (India) Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "RPOWER",
@@ -2954,14 +3025,14 @@
       "expansion_pct_gain": 9.14,
       "expansion_close": 18.98,
       "expansion_volume": 161886883,
-      "volume_ema50_at_expansion": 30330404,
+      "volume_ema50_at_expansion": 30330113,
       "volume_multiple": 5.34,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-30",
       "peak_high": 19.19,
       "max_drawdown_from_peak_close_pct": 11.1,
-      "current_close": 17.06,
-      "as_of_date": "2026-11-30",
+      "current_close": 17.89,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-12",
         "2026-11-20",
@@ -2970,8 +3041,8 @@
       "latest_inside_bar_date": "2026-11-26",
       "name": "Reliance Power Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "SERVOTECH",
@@ -2979,22 +3050,22 @@
       "expansion_pct_gain": 7.79,
       "expansion_close": 68.63,
       "expansion_volume": 2902182,
-      "volume_ema50_at_expansion": 548833,
+      "volume_ema50_at_expansion": 548824,
       "volume_multiple": 5.29,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-04",
       "peak_high": 71.47,
       "max_drawdown_from_peak_close_pct": 12.96,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 64.15,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-17"
       ],
       "latest_inside_bar_date": "2026-11-17",
       "name": "Servotech Power Systems Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "SIGACHI",
@@ -3002,14 +3073,14 @@
       "expansion_pct_gain": 10.92,
       "expansion_close": 30.57,
       "expansion_volume": 15797529,
-      "volume_ema50_at_expansion": 2992318,
+      "volume_ema50_at_expansion": 2992331,
       "volume_multiple": 5.28,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-20",
       "peak_high": 31.72,
       "max_drawdown_from_peak_close_pct": 5.14,
-      "current_close": 31.16,
-      "as_of_date": "2026-11-30",
+      "current_close": 31.28,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-30"
       ],
@@ -3017,7 +3088,30 @@
       "name": "Sigachi Industries Ltd",
       "category": "smallcap",
       "first_seen_asof": "2026-11-30",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
+    },
+    {
+      "symbol": "CONFIPET",
+      "expansion_date": "2026-11-04",
+      "expansion_pct_gain": 12.66,
+      "expansion_close": 63.29,
+      "expansion_volume": 17818514,
+      "volume_ema50_at_expansion": 3388443,
+      "volume_multiple": 5.26,
+      "yearly_high_volume_checked": false,
+      "peak_date": "2026-11-11",
+      "peak_high": 66.0,
+      "max_drawdown_from_peak_close_pct": 5.45,
+      "current_close": 68.04,
+      "as_of_date": "2026-12-01",
+      "inside_bar_dates": [
+        "2026-12-01"
+      ],
+      "latest_inside_bar_date": "2026-12-01",
+      "name": "Confidence Petroleum India Ltd",
+      "category": "smallcap",
+      "first_seen_asof": "2026-12-01",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "JKTYRE",
@@ -3025,22 +3119,23 @@
       "expansion_pct_gain": 8.74,
       "expansion_close": 361.95,
       "expansion_volume": 3302445,
-      "volume_ema50_at_expansion": 643882,
+      "volume_ema50_at_expansion": 643889,
       "volume_multiple": 5.13,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-11",
       "peak_high": 369.0,
       "max_drawdown_from_peak_close_pct": 3.04,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 373.9,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-25",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Jk Tyre & Industries Limited",
       "category": "smallcap",
       "first_seen_asof": "2026-11-25",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "GRMOVER",
@@ -3048,7 +3143,7 @@
       "expansion_pct_gain": 9.95,
       "expansion_close": 87.98,
       "expansion_volume": 7797418,
-      "volume_ema50_at_expansion": 1548209,
+      "volume_ema50_at_expansion": 1548215,
       "volume_multiple": 5.04,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-14",
@@ -3065,7 +3160,7 @@
       "latest_inside_bar_date": "2026-11-13",
       "name": "GRM Overseas Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
+      "first_seen_asof": "2026-11-25",
       "last_seen_asof": "2026-11-25"
     },
     {
@@ -3074,7 +3169,7 @@
       "expansion_pct_gain": 7.54,
       "expansion_close": 246.19,
       "expansion_volume": 10183415,
-      "volume_ema50_at_expansion": 2030449,
+      "volume_ema50_at_expansion": 2030442,
       "volume_multiple": 5.02,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-05",
@@ -3090,7 +3185,7 @@
       "latest_inside_bar_date": "2026-11-26",
       "name": "Nlc India Limited",
       "category": "midcap",
-      "first_seen_asof": "2026-11-24",
+      "first_seen_asof": "2026-11-25",
       "last_seen_asof": "2026-11-26"
     },
     {
@@ -3105,8 +3200,8 @@
       "peak_date": "2026-11-18",
       "peak_high": 1493.8,
       "max_drawdown_from_peak_close_pct": 7.04,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 1519.3,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-27"
       ],
@@ -3114,7 +3209,7 @@
       "name": "Deepak Fertilizers And Petrochemicals Corporation Limited",
       "category": "smallcap",
       "first_seen_asof": "2026-11-27",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "V2RETAIL",
@@ -3122,14 +3217,14 @@
       "expansion_pct_gain": 11.12,
       "expansion_close": 157.36,
       "expansion_volume": 88333356,
-      "volume_ema50_at_expansion": 18160374,
+      "volume_ema50_at_expansion": 18160375,
       "volume_multiple": 4.86,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-20",
       "peak_high": 166.09,
       "max_drawdown_from_peak_close_pct": 14.35,
-      "current_close": 145.05,
-      "as_of_date": "2026-11-30",
+      "current_close": 145.78,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-27",
         "2026-11-30"
@@ -3138,7 +3233,7 @@
       "name": "V2 Retail Limited",
       "category": "smallcap",
       "first_seen_asof": "2026-11-27",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "ANUHPHR",
@@ -3152,16 +3247,16 @@
       "peak_date": "2026-10-30",
       "peak_high": 89.8,
       "max_drawdown_from_peak_close_pct": 12.12,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 81.5,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-09"
       ],
       "latest_inside_bar_date": "2026-11-09",
       "name": "Anuh Pharma Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "GHCL",
@@ -3169,22 +3264,46 @@
       "expansion_pct_gain": 8.03,
       "expansion_close": 450.6,
       "expansion_volume": 798101,
-      "volume_ema50_at_expansion": 167996,
+      "volume_ema50_at_expansion": 167997,
       "volume_multiple": 4.75,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-11",
       "peak_high": 457.95,
-      "max_drawdown_from_peak_close_pct": 6.99,
-      "current_close": 426.15,
-      "as_of_date": "2026-11-27",
+      "max_drawdown_from_peak_close_pct": 10.86,
+      "current_close": 416.05,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
-        "2026-11-19"
+        "2026-11-19",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-19",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Ghcl Limited",
       "category": "smallcap",
       "first_seen_asof": "2026-11-27",
-      "last_seen_asof": "2026-11-29"
+      "last_seen_asof": "2026-12-02"
+    },
+    {
+      "symbol": "SKMEGGPROD",
+      "expansion_date": "2026-11-02",
+      "expansion_pct_gain": 14.29,
+      "expansion_close": 221.02,
+      "expansion_volume": 1680120,
+      "volume_ema50_at_expansion": 354648,
+      "volume_multiple": 4.74,
+      "yearly_high_volume_checked": false,
+      "peak_date": "2026-11-05",
+      "peak_high": 245.25,
+      "max_drawdown_from_peak_close_pct": 13.28,
+      "current_close": 219.03,
+      "as_of_date": "2026-12-01",
+      "inside_bar_dates": [
+        "2026-12-01"
+      ],
+      "latest_inside_bar_date": "2026-12-01",
+      "name": "Skm Egg Products Export (india) Limited",
+      "category": "smallcap",
+      "first_seen_asof": "2026-12-01",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "AURIONPRO",
@@ -3198,16 +3317,17 @@
       "peak_date": "2026-10-29",
       "peak_high": 598.5,
       "max_drawdown_from_peak_close_pct": 9.71,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 562.8,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-27",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Aurionpro Solutions Limited",
       "category": "smallcap",
       "first_seen_asof": "2026-11-27",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "KAMDHENU",
@@ -3215,23 +3335,24 @@
       "expansion_pct_gain": 6.73,
       "expansion_close": 37.42,
       "expansion_volume": 5064971,
-      "volume_ema50_at_expansion": 1089317,
+      "volume_ema50_at_expansion": 1089312,
       "volume_multiple": 4.65,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-05",
       "peak_high": 42.56,
       "max_drawdown_from_peak_close_pct": 15.34,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 38.13,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-12",
-        "2026-11-20"
+        "2026-11-20",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-20",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Kamdhenu Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "MANKIND",
@@ -3239,14 +3360,14 @@
       "expansion_pct_gain": 8.24,
       "expansion_close": 2502.5,
       "expansion_volume": 3030899,
-      "volume_ema50_at_expansion": 654069,
+      "volume_ema50_at_expansion": 654070,
       "volume_multiple": 4.63,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-28",
       "peak_high": 2549.0,
       "max_drawdown_from_peak_close_pct": 3.13,
-      "current_close": 2730.0,
-      "as_of_date": "2026-11-30",
+      "current_close": 2748.9,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-03",
         "2026-11-11",
@@ -3255,8 +3376,8 @@
       "latest_inside_bar_date": "2026-11-12",
       "name": "Mankind Pharma Ltd",
       "category": "midcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "PACEDIGITK",
@@ -3264,23 +3385,24 @@
       "expansion_pct_gain": 10.98,
       "expansion_close": 154.99,
       "expansion_volume": 8942144,
-      "volume_ema50_at_expansion": 1947268,
+      "volume_ema50_at_expansion": 1947245,
       "volume_multiple": 4.59,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-05",
       "peak_high": 166.89,
       "max_drawdown_from_peak_close_pct": 5.54,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 168.6,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-09",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-11-30"
       ],
-      "latest_inside_bar_date": "2026-11-26",
+      "latest_inside_bar_date": "2026-11-30",
       "name": "Pace Digitek Ltd",
       "category": "smallcap",
       "first_seen_asof": "2026-11-30",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "COMSYN",
@@ -3294,16 +3416,17 @@
       "peak_date": "2026-11-16",
       "peak_high": 276.76,
       "max_drawdown_from_peak_close_pct": 7.27,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 269.8,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-25",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Commercial Syn Bags Ltd",
       "category": "smallcap",
       "first_seen_asof": "2026-11-25",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "ENTERO",
@@ -3311,22 +3434,22 @@
       "expansion_pct_gain": 8.34,
       "expansion_close": 1900.4,
       "expansion_volume": 1206807,
-      "volume_ema50_at_expansion": 264517,
+      "volume_ema50_at_expansion": 264516,
       "volume_multiple": 4.56,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-09",
       "peak_high": 2137.6,
       "max_drawdown_from_peak_close_pct": 14.7,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 1837.1,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-19"
       ],
       "latest_inside_bar_date": "2026-11-19",
       "name": "Entero Healthcare Solutions Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "FIVESTAR",
@@ -3334,22 +3457,22 @@
       "expansion_pct_gain": 8.23,
       "expansion_close": 429.85,
       "expansion_volume": 3809545,
-      "volume_ema50_at_expansion": 837250,
+      "volume_ema50_at_expansion": 837264,
       "volume_multiple": 4.55,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-12",
       "peak_high": 458.3,
-      "max_drawdown_from_peak_close_pct": 13.98,
-      "current_close": 394.25,
-      "as_of_date": "2026-11-30",
+      "max_drawdown_from_peak_close_pct": 15.78,
+      "current_close": 386.0,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-23"
       ],
       "latest_inside_bar_date": "2026-11-23",
       "name": "Five-Star Business Finance Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "VRLLOG",
@@ -3357,14 +3480,14 @@
       "expansion_pct_gain": 12.1,
       "expansion_close": 331.2,
       "expansion_volume": 4404105,
-      "volume_ema50_at_expansion": 970993,
+      "volume_ema50_at_expansion": 970994,
       "volume_multiple": 4.54,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-09",
       "peak_high": 348.25,
-      "max_drawdown_from_peak_close_pct": 9.62,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "max_drawdown_from_peak_close_pct": 9.69,
+      "current_close": 334.1,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-12",
         "2026-11-19"
@@ -3372,8 +3495,8 @@
       "latest_inside_bar_date": "2026-11-19",
       "name": "Vrl Logistics Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "AEROENTER",
@@ -3381,7 +3504,7 @@
       "expansion_pct_gain": 10.84,
       "expansion_close": 136.68,
       "expansion_volume": 4240032,
-      "volume_ema50_at_expansion": 946652,
+      "volume_ema50_at_expansion": 946653,
       "volume_multiple": 4.48,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-14",
@@ -3399,7 +3522,7 @@
       "latest_inside_bar_date": "2026-11-18",
       "name": "Aeroflex Enterprises Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
+      "first_seen_asof": "2026-11-25",
       "last_seen_asof": "2026-11-25"
     },
     {
@@ -3408,14 +3531,14 @@
       "expansion_pct_gain": 6.62,
       "expansion_close": 1310.9,
       "expansion_volume": 10003270,
-      "volume_ema50_at_expansion": 2244842,
+      "volume_ema50_at_expansion": 2244849,
       "volume_multiple": 4.46,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-30",
       "peak_high": 1363.7,
       "max_drawdown_from_peak_close_pct": 1.59,
-      "current_close": 1366.9,
-      "as_of_date": "2026-11-30",
+      "current_close": 1378.3,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-06",
         "2026-11-19",
@@ -3425,8 +3548,8 @@
       "latest_inside_bar_date": "2026-11-26",
       "name": "Dr. Reddy's Laboratories Limited",
       "category": "midcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "ROLEXRINGS",
@@ -3434,24 +3557,25 @@
       "expansion_pct_gain": 8.92,
       "expansion_close": 205.67,
       "expansion_volume": 14230174,
-      "volume_ema50_at_expansion": 3232788,
+      "volume_ema50_at_expansion": 3232798,
       "volume_multiple": 4.4,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-12",
       "peak_high": 220.0,
       "max_drawdown_from_peak_close_pct": 14.14,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 192.25,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-13",
         "2026-11-23",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-26",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Rolex Rings Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "PRAKASH",
@@ -3459,14 +3583,14 @@
       "expansion_pct_gain": 8.18,
       "expansion_close": 126.91,
       "expansion_volume": 2468669,
-      "volume_ema50_at_expansion": 566188,
+      "volume_ema50_at_expansion": 566187,
       "volume_multiple": 4.36,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-21",
       "peak_high": 129.0,
-      "max_drawdown_from_peak_close_pct": 16.51,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "max_drawdown_from_peak_close_pct": 17.21,
+      "current_close": 110.11,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-10-28",
         "2026-10-30",
@@ -3477,8 +3601,8 @@
       "latest_inside_bar_date": "2026-11-17",
       "name": "Prakash Industries Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "ATL",
@@ -3486,14 +3610,14 @@
       "expansion_pct_gain": 8.11,
       "expansion_close": 28.12,
       "expansion_volume": 1179737,
-      "volume_ema50_at_expansion": 270712,
+      "volume_ema50_at_expansion": 270713,
       "volume_multiple": 4.36,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-16",
       "peak_high": 29.5,
       "max_drawdown_from_peak_close_pct": 19.32,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 24.62,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-10-28",
         "2026-11-11",
@@ -3504,7 +3628,30 @@
       "name": "Allcargo Terminals Ltd",
       "category": "smallcap",
       "first_seen_asof": "2026-11-25",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
+    },
+    {
+      "symbol": "PRINCEPIPE",
+      "expansion_date": "2026-11-05",
+      "expansion_pct_gain": 6.88,
+      "expansion_close": 318.25,
+      "expansion_volume": 2398452,
+      "volume_ema50_at_expansion": 567322,
+      "volume_multiple": 4.23,
+      "yearly_high_volume_checked": false,
+      "peak_date": "2026-11-05",
+      "peak_high": 325.9,
+      "max_drawdown_from_peak_close_pct": 13.75,
+      "current_close": 287.55,
+      "as_of_date": "2026-12-01",
+      "inside_bar_dates": [
+        "2026-11-30"
+      ],
+      "latest_inside_bar_date": "2026-11-30",
+      "name": "Prince Pipes & Fittings Ltd",
+      "category": "smallcap",
+      "first_seen_asof": "2026-11-30",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "DEVYANI",
@@ -3512,14 +3659,14 @@
       "expansion_pct_gain": 8.87,
       "expansion_close": 129.21,
       "expansion_volume": 9941725,
-      "volume_ema50_at_expansion": 2381940,
+      "volume_ema50_at_expansion": 2381945,
       "volume_multiple": 4.17,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-11",
       "peak_high": 133.44,
       "max_drawdown_from_peak_close_pct": 10.28,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 128.88,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-26"
       ],
@@ -3527,7 +3674,53 @@
       "name": "Devyani International Ltd",
       "category": "smallcap",
       "first_seen_asof": "2026-11-26",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
+    },
+    {
+      "symbol": "PGEL",
+      "expansion_date": "2026-11-19",
+      "expansion_pct_gain": 7.24,
+      "expansion_close": 578.25,
+      "expansion_volume": 7361913,
+      "volume_ema50_at_expansion": 1770263,
+      "volume_multiple": 4.16,
+      "yearly_high_volume_checked": false,
+      "peak_date": "2026-11-23",
+      "peak_high": 600.55,
+      "max_drawdown_from_peak_close_pct": 5.54,
+      "current_close": 575.5,
+      "as_of_date": "2026-12-01",
+      "inside_bar_dates": [
+        "2026-12-01"
+      ],
+      "latest_inside_bar_date": "2026-12-01",
+      "name": "Pg Electroplast Limited",
+      "category": "smallcap",
+      "first_seen_asof": "2026-12-01",
+      "last_seen_asof": "2026-12-02"
+    },
+    {
+      "symbol": "ACUTAAS",
+      "expansion_date": "2026-10-29",
+      "expansion_pct_gain": 7.19,
+      "expansion_close": 3976.7,
+      "expansion_volume": 2936878,
+      "volume_ema50_at_expansion": 710835,
+      "volume_multiple": 4.13,
+      "yearly_high_volume_checked": false,
+      "peak_date": "2026-11-02",
+      "peak_high": 4045.3,
+      "max_drawdown_from_peak_close_pct": 6.79,
+      "current_close": 4115.0,
+      "as_of_date": "2026-12-01",
+      "inside_bar_dates": [
+        "2026-12-01"
+      ],
+      "latest_inside_bar_date": "2026-12-01",
+      "name": "Acutaas Chemicals Ltd",
+      "category": "smallcap",
+      "first_seen_asof": "2026-12-01",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "TATACHEM",
@@ -3535,7 +3728,7 @@
       "expansion_pct_gain": 8.0,
       "expansion_close": 636.95,
       "expansion_volume": 9766733,
-      "volume_ema50_at_expansion": 2389537,
+      "volume_ema50_at_expansion": 2389539,
       "volume_multiple": 4.09,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-14",
@@ -3552,7 +3745,7 @@
       "latest_inside_bar_date": "2026-11-23",
       "name": "Tata Chemicals Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
+      "first_seen_asof": "2026-11-25",
       "last_seen_asof": "2026-11-25"
     },
     {
@@ -3561,7 +3754,7 @@
       "expansion_pct_gain": 7.1,
       "expansion_close": 710.9,
       "expansion_volume": 51316917,
-      "volume_ema50_at_expansion": 12578913,
+      "volume_ema50_at_expansion": 12578911,
       "volume_multiple": 4.08,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-16",
@@ -3576,33 +3769,7 @@
       "name": "Kalyan Jewellers India Ltd",
       "category": "midcap",
       "first_seen_asof": "2026-11-30",
-      "last_seen_asof": "2026-12-01"
-    },
-    {
-      "symbol": "MCLEODRUSS",
-      "expansion_date": "2026-10-16",
-      "expansion_pct_gain": 9.67,
-      "expansion_close": 51.51,
-      "expansion_volume": 1495136,
-      "volume_ema50_at_expansion": 370401,
-      "volume_multiple": 4.04,
-      "yearly_high_volume_checked": false,
-      "peak_date": "2026-10-19",
-      "peak_high": 52.55,
-      "max_drawdown_from_peak_close_pct": 19.7,
-      "current_close": 42.82,
-      "as_of_date": "2026-11-23",
-      "inside_bar_dates": [
-        "2026-10-27",
-        "2026-11-03",
-        "2026-11-09",
-        "2026-11-20"
-      ],
-      "latest_inside_bar_date": "2026-11-20",
-      "name": "Mcleod Russel India Limited",
-      "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-11-24"
+      "last_seen_asof": "2026-11-30"
     },
     {
       "symbol": "OLAELEC",
@@ -3610,14 +3777,14 @@
       "expansion_pct_gain": 16.23,
       "expansion_close": 34.8,
       "expansion_volume": 332028207,
-      "volume_ema50_at_expansion": 82689002,
+      "volume_ema50_at_expansion": 82688370,
       "volume_multiple": 4.02,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-28",
       "peak_high": 37.47,
-      "max_drawdown_from_peak_close_pct": 15.32,
-      "current_close": 31.8,
-      "as_of_date": "2026-11-30",
+      "max_drawdown_from_peak_close_pct": 18.65,
+      "current_close": 30.48,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-04",
         "2026-11-19",
@@ -3626,8 +3793,8 @@
       "latest_inside_bar_date": "2026-11-20",
       "name": "Ola Electric Mobility Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "TANLA",
@@ -3635,14 +3802,14 @@
       "expansion_pct_gain": 7.08,
       "expansion_close": 694.5,
       "expansion_volume": 4645685,
-      "volume_ema50_at_expansion": 1162558,
+      "volume_ema50_at_expansion": 1162559,
       "volume_multiple": 4.0,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-12",
       "peak_high": 738.95,
       "max_drawdown_from_peak_close_pct": 16.54,
-      "current_close": 616.7,
-      "as_of_date": "2026-11-30",
+      "current_close": 657.8,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-23",
         "2026-11-30"
@@ -3650,8 +3817,8 @@
       "latest_inside_bar_date": "2026-11-30",
       "name": "Tanla Solutions Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "63MOONS",
@@ -3659,7 +3826,7 @@
       "expansion_pct_gain": 7.53,
       "expansion_close": 824.0,
       "expansion_volume": 2274072,
-      "volume_ema50_at_expansion": 568514,
+      "volume_ema50_at_expansion": 568518,
       "volume_multiple": 4.0,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-15",
@@ -3677,7 +3844,7 @@
       "latest_inside_bar_date": "2026-11-19",
       "name": "63 Moons Technologies Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
+      "first_seen_asof": "2026-11-25",
       "last_seen_asof": "2026-11-25"
     },
     {
@@ -3686,23 +3853,24 @@
       "expansion_pct_gain": 10.35,
       "expansion_close": 166.59,
       "expansion_volume": 1449147,
-      "volume_ema50_at_expansion": 367390,
+      "volume_ema50_at_expansion": 367391,
       "volume_multiple": 3.94,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-11",
       "peak_high": 186.75,
       "max_drawdown_from_peak_close_pct": 14.48,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 169.91,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-17",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-30"
       ],
-      "latest_inside_bar_date": "2026-11-27",
+      "latest_inside_bar_date": "2026-11-30",
       "name": "Capacite Infraprojects Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "AGIIL",
@@ -3710,14 +3878,14 @@
       "expansion_pct_gain": 6.51,
       "expansion_close": 255.51,
       "expansion_volume": 6873090,
-      "volume_ema50_at_expansion": 1751279,
+      "volume_ema50_at_expansion": 1751281,
       "volume_multiple": 3.92,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-06",
       "peak_high": 308.8,
       "max_drawdown_from_peak_close_pct": 3.86,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 324.3,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-09",
         "2026-11-26"
@@ -3725,8 +3893,8 @@
       "latest_inside_bar_date": "2026-11-26",
       "name": "AGI Infra Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "AGIIL",
@@ -3734,7 +3902,7 @@
       "expansion_pct_gain": 8.62,
       "expansion_close": 300.93,
       "expansion_volume": 8538701,
-      "volume_ema50_at_expansion": 2184973,
+      "volume_ema50_at_expansion": 2184975,
       "volume_multiple": 3.91,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-13",
@@ -3757,7 +3925,7 @@
       "expansion_pct_gain": 7.21,
       "expansion_close": 676.32,
       "expansion_volume": 1435419,
-      "volume_ema50_at_expansion": 371331,
+      "volume_ema50_at_expansion": 371333,
       "volume_multiple": 3.87,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-16",
@@ -3771,7 +3939,7 @@
       "latest_inside_bar_date": "2026-11-20",
       "name": "Tips Music Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
+      "first_seen_asof": "2026-11-25",
       "last_seen_asof": "2026-11-25"
     },
     {
@@ -3780,22 +3948,22 @@
       "expansion_pct_gain": 10.4,
       "expansion_close": 569.6,
       "expansion_volume": 1333483,
-      "volume_ema50_at_expansion": 347599,
+      "volume_ema50_at_expansion": 347600,
       "volume_multiple": 3.84,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-11",
       "peak_high": 604.0,
       "max_drawdown_from_peak_close_pct": 9.54,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 557.1,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-17"
       ],
       "latest_inside_bar_date": "2026-11-17",
       "name": "Authum Investment & Infrastructure Ltd",
       "category": "midcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "YATRA",
@@ -3803,14 +3971,14 @@
       "expansion_pct_gain": 6.56,
       "expansion_close": 81.87,
       "expansion_volume": 5008152,
-      "volume_ema50_at_expansion": 1338466,
+      "volume_ema50_at_expansion": 1338467,
       "volume_multiple": 3.74,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-17",
       "peak_high": 103.0,
-      "max_drawdown_from_peak_close_pct": 16.43,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "max_drawdown_from_peak_close_pct": 17.77,
+      "current_close": 87.44,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-26",
         "2026-11-27"
@@ -3819,7 +3987,30 @@
       "name": "Yatra Online Ltd",
       "category": "smallcap",
       "first_seen_asof": "2026-11-26",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
+    },
+    {
+      "symbol": "BALAJITELE",
+      "expansion_date": "2026-11-11",
+      "expansion_pct_gain": 10.54,
+      "expansion_close": 97.42,
+      "expansion_volume": 786754,
+      "volume_ema50_at_expansion": 211430,
+      "volume_multiple": 3.72,
+      "yearly_high_volume_checked": false,
+      "peak_date": "2026-11-13",
+      "peak_high": 107.0,
+      "max_drawdown_from_peak_close_pct": 14.07,
+      "current_close": 101.95,
+      "as_of_date": "2026-12-01",
+      "inside_bar_dates": [
+        "2026-11-30"
+      ],
+      "latest_inside_bar_date": "2026-11-30",
+      "name": "Balaji Telefilms Limited",
+      "category": "smallcap",
+      "first_seen_asof": "2026-11-30",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "ALEMBICLTD",
@@ -3827,14 +4018,14 @@
       "expansion_pct_gain": 8.53,
       "expansion_close": 115.67,
       "expansion_volume": 8762479,
-      "volume_ema50_at_expansion": 2353770,
+      "volume_ema50_at_expansion": 2353771,
       "volume_multiple": 3.72,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-13",
       "peak_high": 118.23,
       "max_drawdown_from_peak_close_pct": 12.69,
-      "current_close": 107.33,
-      "as_of_date": "2026-11-30",
+      "current_close": 108.5,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-26"
       ],
@@ -3842,7 +4033,7 @@
       "name": "Alembic Limited",
       "category": "smallcap",
       "first_seen_asof": "2026-11-26",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "ZEEL",
@@ -3850,14 +4041,14 @@
       "expansion_pct_gain": 10.05,
       "expansion_close": 67.87,
       "expansion_volume": 79312643,
-      "volume_ema50_at_expansion": 21387656,
+      "volume_ema50_at_expansion": 21387648,
       "volume_multiple": 3.71,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-11",
       "peak_high": 71.96,
       "max_drawdown_from_peak_close_pct": 8.28,
-      "current_close": 67.19,
-      "as_of_date": "2026-11-30",
+      "current_close": 67.75,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-13",
         "2026-11-20"
@@ -3866,7 +4057,7 @@
       "name": "Zee Entertainment Enterprises Limited",
       "category": "smallcap",
       "first_seen_asof": "2026-11-26",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "BANDHANBNK",
@@ -3874,7 +4065,7 @@
       "expansion_pct_gain": 9.21,
       "expansion_close": 172.0,
       "expansion_volume": 51599380,
-      "volume_ema50_at_expansion": 14025156,
+      "volume_ema50_at_expansion": 14025160,
       "volume_multiple": 3.68,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-15",
@@ -3891,7 +4082,7 @@
       "latest_inside_bar_date": "2026-11-26",
       "name": "Bandhan Bank Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
+      "first_seen_asof": "2026-11-25",
       "last_seen_asof": "2026-11-26"
     },
     {
@@ -3906,16 +4097,16 @@
       "peak_date": "2026-11-05",
       "peak_high": 687.2,
       "max_drawdown_from_peak_close_pct": 10.97,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 691.65,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-12"
       ],
       "latest_inside_bar_date": "2026-11-12",
       "name": "Balrampur Chini Mills Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "ASKAUTOLTD",
@@ -3923,22 +4114,23 @@
       "expansion_pct_gain": 8.31,
       "expansion_close": 627.7,
       "expansion_volume": 1394860,
-      "volume_ema50_at_expansion": 385189,
+      "volume_ema50_at_expansion": 385190,
       "volume_multiple": 3.62,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-12",
       "peak_high": 656.05,
       "max_drawdown_from_peak_close_pct": 4.96,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 634.35,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
-        "2026-11-18"
+        "2026-11-18",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-18",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "ASK Automotive Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "ADVENZYMES",
@@ -3952,16 +4144,17 @@
       "peak_date": "2026-11-02",
       "peak_high": 288.0,
       "max_drawdown_from_peak_close_pct": 4.77,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 288.95,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
-        "2026-11-20"
+        "2026-11-20",
+        "2026-11-30"
       ],
-      "latest_inside_bar_date": "2026-11-20",
+      "latest_inside_bar_date": "2026-11-30",
       "name": "Advanced Enzyme Technologies Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "IXIGO",
@@ -3969,14 +4162,14 @@
       "expansion_pct_gain": 13.23,
       "expansion_close": 163.79,
       "expansion_volume": 14219226,
-      "volume_ema50_at_expansion": 4024976,
+      "volume_ema50_at_expansion": 4024975,
       "volume_multiple": 3.53,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-09",
       "peak_high": 169.5,
       "max_drawdown_from_peak_close_pct": 3.73,
-      "current_close": 166.43,
-      "as_of_date": "2026-11-30",
+      "current_close": 164.99,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-18",
         "2026-11-27"
@@ -3984,8 +4177,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "Le Travenues Technology Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "DEN",
@@ -4009,7 +4202,7 @@
       "latest_inside_bar_date": "2026-11-16",
       "name": "Den Networks Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
+      "first_seen_asof": "2026-11-25",
       "last_seen_asof": "2026-11-26"
     },
     {
@@ -4023,42 +4216,17 @@
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-09",
       "peak_high": 348.25,
-      "max_drawdown_from_peak_close_pct": 9.62,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "max_drawdown_from_peak_close_pct": 9.69,
+      "current_close": 334.1,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-19"
       ],
       "latest_inside_bar_date": "2026-11-19",
       "name": "Vrl Logistics Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
-    },
-    {
-      "symbol": "OSWALAGRO",
-      "expansion_date": "2026-10-26",
-      "expansion_pct_gain": 19.99,
-      "expansion_close": 38.29,
-      "expansion_volume": 355117,
-      "volume_ema50_at_expansion": 104774,
-      "volume_multiple": 3.39,
-      "yearly_high_volume_checked": false,
-      "peak_date": "2026-10-27",
-      "peak_high": 40.88,
-      "max_drawdown_from_peak_close_pct": 19.26,
-      "current_close": 33.01,
-      "as_of_date": "2026-11-23",
-      "inside_bar_dates": [
-        "2026-11-05",
-        "2026-11-09",
-        "2026-11-18"
-      ],
-      "latest_inside_bar_date": "2026-11-18",
-      "name": "Oswal Agro Mills Ltd",
-      "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-11-24"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "REDINGTON",
@@ -4066,14 +4234,14 @@
       "expansion_pct_gain": 9.4,
       "expansion_close": 366.75,
       "expansion_volume": 18805231,
-      "volume_ema50_at_expansion": 5566055,
+      "volume_ema50_at_expansion": 5566089,
       "volume_multiple": 3.38,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-05",
       "peak_high": 378.95,
-      "max_drawdown_from_peak_close_pct": 14.3,
-      "current_close": 326.55,
-      "as_of_date": "2026-11-30",
+      "max_drawdown_from_peak_close_pct": 15.79,
+      "current_close": 319.1,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-17",
         "2026-11-27"
@@ -4081,8 +4249,31 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "Redington (india) Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
+    },
+    {
+      "symbol": "AMBER",
+      "expansion_date": "2026-11-19",
+      "expansion_pct_gain": 7.38,
+      "expansion_close": 6697.0,
+      "expansion_volume": 1197801,
+      "volume_ema50_at_expansion": 359774,
+      "volume_multiple": 3.33,
+      "yearly_high_volume_checked": false,
+      "peak_date": "2026-11-26",
+      "peak_high": 7006.0,
+      "max_drawdown_from_peak_close_pct": 3.38,
+      "current_close": 6806.5,
+      "as_of_date": "2026-12-01",
+      "inside_bar_dates": [
+        "2026-12-01"
+      ],
+      "latest_inside_bar_date": "2026-12-01",
+      "name": "Amber Enterprises India Ltd",
+      "category": "smallcap",
+      "first_seen_asof": "2026-12-01",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "ZENSARTECH",
@@ -4090,14 +4281,14 @@
       "expansion_pct_gain": 8.11,
       "expansion_close": 537.3,
       "expansion_volume": 8681481,
-      "volume_ema50_at_expansion": 2612191,
+      "volume_ema50_at_expansion": 2612192,
       "volume_multiple": 3.32,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-02",
       "peak_high": 562.5,
       "max_drawdown_from_peak_close_pct": 8.34,
-      "current_close": 523.05,
-      "as_of_date": "2026-11-30",
+      "current_close": 541.4,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-27"
       ],
@@ -4105,7 +4296,7 @@
       "name": "Zensar Technologies Limited",
       "category": "smallcap",
       "first_seen_asof": "2026-11-27",
-      "last_seen_asof": "2026-12-01"
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "HUHTAMAKI",
@@ -4113,24 +4304,48 @@
       "expansion_pct_gain": 20.0,
       "expansion_close": 229.57,
       "expansion_volume": 1788770,
-      "volume_ema50_at_expansion": 546354,
+      "volume_ema50_at_expansion": 546358,
       "volume_multiple": 3.27,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-10-29",
       "peak_high": 243.41,
       "max_drawdown_from_peak_close_pct": 14.93,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 227.91,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-04",
         "2026-11-25",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-30"
       ],
-      "latest_inside_bar_date": "2026-11-27",
+      "latest_inside_bar_date": "2026-11-30",
       "name": "Huhtamaki India Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
+    },
+    {
+      "symbol": "ACUTAAS",
+      "expansion_date": "2026-10-26",
+      "expansion_pct_gain": 6.73,
+      "expansion_close": 3348.8,
+      "expansion_volume": 1244552,
+      "volume_ema50_at_expansion": 381363,
+      "volume_multiple": 3.26,
+      "yearly_high_volume_checked": false,
+      "peak_date": "2026-10-29",
+      "peak_high": 4032.2,
+      "max_drawdown_from_peak_close_pct": 6.48,
+      "current_close": 4115.0,
+      "as_of_date": "2026-12-01",
+      "inside_bar_dates": [
+        "2026-12-01"
+      ],
+      "latest_inside_bar_date": "2026-12-01",
+      "name": "Acutaas Chemicals Ltd",
+      "category": "smallcap",
+      "first_seen_asof": "2026-12-01",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "GREENPANEL",
@@ -4144,18 +4359,19 @@
       "peak_date": "2026-11-09",
       "peak_high": 147.26,
       "max_drawdown_from_peak_close_pct": 1.01,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 150.2,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-13",
         "2026-11-25",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-01"
       ],
-      "latest_inside_bar_date": "2026-11-26",
+      "latest_inside_bar_date": "2026-12-01",
       "name": "Greenpanel Industries Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "JASH",
@@ -4169,8 +4385,8 @@
       "peak_date": "2026-11-05",
       "peak_high": 565.5,
       "max_drawdown_from_peak_close_pct": 9.97,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 531.0,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-23",
         "2026-11-27"
@@ -4178,8 +4394,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "Jash Engineering Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "BBOX",
@@ -4187,14 +4403,14 @@
       "expansion_pct_gain": 6.56,
       "expansion_close": 868.2,
       "expansion_volume": 2832143,
-      "volume_ema50_at_expansion": 893973,
+      "volume_ema50_at_expansion": 893970,
       "volume_multiple": 3.17,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-13",
       "peak_high": 950.0,
       "max_drawdown_from_peak_close_pct": 10.16,
-      "current_close": 878.8,
-      "as_of_date": "2026-11-30",
+      "current_close": 935.25,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-20",
         "2026-11-26",
@@ -4203,8 +4419,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "Black Box Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "QUESS",
@@ -4212,22 +4428,22 @@
       "expansion_pct_gain": 8.0,
       "expansion_close": 345.7,
       "expansion_volume": 1476906,
-      "volume_ema50_at_expansion": 477415,
+      "volume_ema50_at_expansion": 477417,
       "volume_multiple": 3.09,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-11",
       "peak_high": 356.6,
-      "max_drawdown_from_peak_close_pct": 8.5,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "max_drawdown_from_peak_close_pct": 9.24,
+      "current_close": 325.7,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-20"
       ],
       "latest_inside_bar_date": "2026-11-20",
       "name": "Quess Corp Limited",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "RGL",
@@ -4235,24 +4451,25 @@
       "expansion_pct_gain": 8.57,
       "expansion_close": 154.31,
       "expansion_volume": 3159223,
-      "volume_ema50_at_expansion": 1037098,
+      "volume_ema50_at_expansion": 1037100,
       "volume_multiple": 3.05,
       "yearly_high_volume_checked": false,
       "peak_date": "2026-11-11",
       "peak_high": 162.0,
       "max_drawdown_from_peak_close_pct": 15.12,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 150.94,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-16",
         "2026-11-18",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-30"
       ],
-      "latest_inside_bar_date": "2026-11-27",
+      "latest_inside_bar_date": "2026-11-30",
       "name": "Renaissance Global Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     },
     {
       "symbol": "SUDEEPPHRM",
@@ -4266,8 +4483,8 @@
       "peak_date": "2026-10-29",
       "peak_high": 1162.5,
       "max_drawdown_from_peak_close_pct": 8.1,
-      "current_close": NaN,
-      "as_of_date": "2026-11-30",
+      "current_close": 1312.6,
+      "as_of_date": "2026-12-01",
       "inside_bar_dates": [
         "2026-11-06",
         "2026-11-20",
@@ -4276,8 +4493,8 @@
       "latest_inside_bar_date": "2026-11-27",
       "name": "Sudeep Pharma Ltd",
       "category": "smallcap",
-      "first_seen_asof": "2026-11-24",
-      "last_seen_asof": "2026-12-01"
+      "first_seen_asof": "2026-11-25",
+      "last_seen_asof": "2026-12-02"
     }
   ]
 }
